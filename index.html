@@ -3,239 +3,186 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jewel Gesim, Power Platform architect</title>
-<meta name="description" content="Jewel Cedrick Gesim, Power Platform architect in Cebu: enterprise automation and AI, client apps, civic tech, and web apps and games built after hours.">
-<meta name="claude:search" content="A clean, professional one-page portfolio for a Power Platform architect. It shows case studies with small interface previews, a before-and-after switch for three processes, training survey results with score bars, side projects, a toolkit, experience and contact details. White page, navy accent, Inter type; also prints as a PDF.">
+<title>Jewel Gesim, AI Automation Architect</title>
+<meta name="description" content="Jewel Cedrick Gesim is an AI automation architect in Cebu who specializes in Microsoft Power Platform: enterprise automation, AI integrations, client apps and civic tech.">
+<meta name="claude:search" content="A dark, professional one-page portfolio for an AI automation architect who specializes in Power Platform. It shows five selected projects with small app previews, a short section on building with AI agents over MCP, university and corporate teaching with course survey results, six side projects, experience and contact details. Charcoal background, soft blue accent, Inter type; prints as a light PDF.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
- --bg:light-dark(#ffffff,#0d1117);--alt:light-dark(#f6f7f9,#141a22);--card:light-dark(#ffffff,#161d27);
- --ink:light-dark(#111827,#e6eaf0);--sub:light-dark(#566070,#9aa5b4);--line:light-dark(#e3e6eb,#263040);
- --acc:light-dark(#12355b,#8cb8e8);--accbg:light-dark(#eaf1f8,#1a2a3e);--gap:light-dark(#b4530b,#f0a35e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;
+ --bg:#121316;--s1:#181a1e;--s2:#1f2227;--line:#2a2e34;
+ --ink:#e8e9eb;--sub:#a3a8b0;--acc:#8ab4f8;--accink:#0c1a2e;
+ --ok:#81c995;--warn:#fdd663;
+ --hd:"Inter Tight",Inter,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}
-h1{font-size:clamp(36px,5vw,52px);font-weight:700;line-height:1.08;letter-spacing:-.02em}
-h2{font-size:clamp(26px,3vw,32px);font-weight:700;line-height:1.15;letter-spacing:-.015em}
-h3{font-size:18px;font-weight:600;line-height:1.3}
+h1,h2,h3{font-family:var(--hd);letter-spacing:-.02em}
+h1{font-size:clamp(40px,5.4vw,60px);font-weight:600;line-height:1.05}
+h2{font-size:clamp(28px,3vw,36px);font-weight:600;line-height:1.15}
+h3{font-size:21px;font-weight:600;line-height:1.3}
 a{color:var(--acc)}
+::selection{background:var(--acc);color:var(--accink)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1120px;margin:0 auto;padding-inline:max(24px,4vw)}
-section{padding-block:clamp(56px,7vw,96px)}
-section.alt{background:var(--alt)}
-.sh{display:grid;gap:10px;margin-bottom:36px;max-width:640px}
-.sh p{color:var(--sub);font-size:17px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:8px;background:var(--acc);color:var(--bg);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--acc)}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(24px,4vw)}
+section{padding-block:clamp(64px,8vw,112px);border-top:1px solid var(--line)}
+.intro{max-width:620px;margin-bottom:44px}
+.intro p{color:var(--sub);margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--acc);color:var(--accink);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--acc)}
 .btn.o{background:transparent;color:var(--ink);border-color:var(--line)}
-.btn:hover{filter:brightness(1.08)}
-.btn.o:hover{border-color:var(--sub)}
+.btn:hover{filter:brightness(1.07)}.btn.o:hover{border-color:var(--sub)}
 
-/* Nav */
-nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top{position:sticky;top:0;z-index:10;background:rgba(18,19,22,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav.top .wrap{display:flex;align-items:center;gap:28px;height:64px}
-nav.top b{font-weight:600;margin-right:auto}
+nav.top b{font-family:var(--hd);font-weight:600;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav.top b i{font-style:normal;width:30px;height:30px;border-radius:8px;background:var(--acc);color:var(--accink);display:grid;place-items:center;font-size:13px;font-weight:700}
 nav.top a{color:var(--sub);text-decoration:none;font-size:15px}
 nav.top a:hover{color:var(--ink)}
-nav.top a.btn{color:var(--bg);min-height:38px;padding:0 16px}
+nav.top a.btn{color:var(--accink);min-height:38px;padding:0 16px}
 
-/* Hero */
-.hero{padding-block:clamp(56px,8vw,104px) clamp(40px,5vw,64px)}
-.hero .lbl{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--sub);margin-bottom:20px}
-.hero .lbl i{width:8px;height:8px;border-radius:50%;background:#1f9d55}
-.hero .lede{font-size:clamp(18px,1.8vw,21px);color:var(--sub);max-width:640px;margin-top:20px;line-height:1.5}
-.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,72px);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.figs div{padding:22px 24px;border-left:1px solid var(--line)}
-.figs div:first-child{border-left:0}
-.figs b{display:block;font-size:clamp(28px,3vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.1;color:var(--acc)}
-.figs span{display:block;font-size:14px;color:var(--sub);margin-top:6px}
+.hero{padding-block:clamp(72px,10vw,128px) clamp(56px,7vw,88px);border:0}
+.hero .role{font-size:15px;color:var(--sub);margin-bottom:18px}
+.hero .lede{font-size:clamp(18px,1.7vw,21px);color:var(--sub);max-width:660px;margin-top:22px;line-height:1.6}
+.hero .lede b{color:var(--ink);font-weight:500}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:clamp(56px,7vw,80px);background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.figs div{background:var(--s1);padding:24px}
+.figs b{display:block;font-family:var(--hd);font-size:clamp(30px,3.2vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.figs span{display:block;font-size:14px;color:var(--sub);margin-top:8px;line-height:1.5}
 
-/* Work */
-.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.case{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;break-inside:avoid}
-.prev{height:250px;overflow:hidden;background:var(--alt);border-bottom:1px solid var(--line);padding:18px 18px 0;position:relative}
-.prev::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40px;background:linear-gradient(transparent,var(--alt))}
-.prev>[data-ui]{border-radius:8px 8px 0 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.prev img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;border-radius:8px 8px 0 0}
-.cb{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
-.meta{font-size:13px;font-weight:500;color:var(--acc)}
-.cb p{font-size:15px;color:var(--sub)}
-.cb p b{color:var(--ink);font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:2px 0 0}
-.chips li{font-size:12.5px;font-weight:500;padding:3px 9px;border-radius:6px;background:var(--alt);color:var(--sub)}
-.res{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:15px;font-weight:500;color:var(--ink)}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:start;padding-block:44px;border-top:1px solid var(--line);break-inside:avoid}
+.case:first-of-type{border-top:0;padding-top:0}
+.case:nth-of-type(even) .shot{order:2}
+.shot{background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:22px 22px 0;height:300px;overflow:hidden;position:relative}
+.shot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:48px;background:linear-gradient(transparent,var(--s2))}
+.shot>[data-ui]{border-radius:8px 8px 0 0}
+.where{font-size:14px;color:var(--acc);font-weight:500;margin-bottom:8px}
+.case h3{margin-bottom:14px}
+.case p{color:var(--sub);margin-top:12px}
+.case .where{margin-top:0}
+.case .out{color:var(--ink)}
+.case .tools{font-size:14px;color:var(--sub);margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
 
-/* Interface fragments (sample data only) */
 [data-ui]{background:#fff;color:#1b1c1e;font-size:13px;line-height:1.4;padding:16px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
 [data-ui] .h{font-weight:700;font-size:14px}
 [data-ui] .s{color:#5d6066;font-size:12px}
 [data-ui] .c{background:#f7f8fa;border:1px solid #e4e6ea;border-radius:6px;padding:10px 12px;display:grid;gap:3px}
-[data-ui] .ok{color:#127a43;font-weight:600}
-[data-ui] .wait{color:#b4530b;font-weight:600}
-[data-ui] .pill{display:inline-block;padding:2px 8px;border-radius:99px;background:#eceef1;font-size:11px;font-weight:600}
-[data-ui] .pill.or{background:#fdebd8;color:#9a4508}
-[data-ui] .pill.gr{background:#dcf2e4;color:#0f6a3a}
+[data-ui] .ok{color:#137333;font-weight:600}
+[data-ui] .wait{color:#b06000;font-weight:600}
+[data-ui] .pill{display:inline-block;padding:2px 8px;border-radius:99px;background:#e6f4ea;color:#137333;font-size:11px;font-weight:600}
+[data-ui] .pipe{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;font-weight:600;font-size:12px}
+[data-ui] .pipe div{padding:10px 4px;border-radius:6px;background:#e6f4ea;color:#137333}
+[data-ui] .pipe div.w{background:#fef7e0;color:#b06000}
+[data-ui] .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;font-size:11px;text-align:center}
+[data-ui] .cal span{padding:5px 0;border-radius:4px;background:#f1f3f4}
+[data-ui] .cal span.t{background:#1a73e8;color:#fff}
+[data-ui] .bars{display:grid;gap:6px}
+[data-ui] .bars div{display:grid;grid-template-columns:56px 1fr 34px;align-items:center;gap:8px;font-size:11px}
+[data-ui] .bars i{display:block;height:10px;background:#aecbfa;border-radius:2px}
+[data-ui] .bars .x i{background:#1a73e8}
 [data-ui] table{width:100%;border-collapse:collapse;font-size:12px}
 [data-ui] td,[data-ui] th{text-align:left;padding:6px 5px;border-bottom:1px solid #e8e9ec}
 [data-ui] th{color:#5d6066;font-weight:600}
 [data-ui] .num{text-align:right;font-variant-numeric:tabular-nums}
-[data-ui] .hot td{background:#fdf1e6}
-[data-ui] .pipe{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;font-weight:600;font-size:12px}
-[data-ui] .pipe div{padding:10px 4px;border-radius:6px;background:#dcf2e4;color:#0f6a3a}
-[data-ui] .pipe div.w{background:#fdebd8;color:#9a4508}
-[data-ui] .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;font-size:11px;text-align:center}
-[data-ui] .cal span{padding:5px 0;border-radius:4px;background:#f3f4f6;position:relative}
-[data-ui] .cal span.d::after{content:"";position:absolute;left:50%;bottom:1px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#12355b}
-[data-ui] .cal span.t{background:#12355b;color:#fff}
-[data-ui] .bars{display:grid;gap:6px}
-[data-ui] .bars div{display:grid;grid-template-columns:56px 1fr 28px;align-items:center;gap:8px;font-size:11px}
-[data-ui] .bars i{display:block;height:10px;background:#a9bdd2;border-radius:2px}
-[data-ui] .bars .x i{background:#12355b}
-[data-ui] .q{align-self:flex-end;background:#12355b;color:#fff;padding:8px 12px;border-radius:12px 12px 2px 12px;max-width:85%}
+[data-ui] .q{align-self:flex-end;background:#1a73e8;color:#fff;padding:8px 12px;border-radius:12px 12px 2px 12px;max-width:85%}
 [data-ui] .scan{display:grid;grid-template-columns:80px 1fr;gap:12px;align-items:start}
 [data-ui] .paper{aspect-ratio:3/4;background:#fff;border:1px solid #d9dadc;transform:rotate(-4deg);padding:8px 6px;display:grid;gap:4px;align-content:start}
 [data-ui] .paper i{display:block;height:3px;background:#c9cbcf}
 [data-ui] .paper i:nth-child(3n){width:60%}
 [data-ui] .art{font-size:12px;padding:6px 0;border-bottom:1px solid #e8e9ec}
-.mail .ln{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:8px 0;border-bottom:1px solid #e8e9ec}
-.mail .ln b{font-weight:600}
-.mail .ln .s{grid-column:1/-1}
 
-/* Before / after */
-.ba{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
-.tabs{display:grid;gap:8px}
-.tabs button{font:inherit;text-align:left;padding:14px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-weight:500;min-height:48px}
-.tabs button[aria-pressed=true]{border-color:var(--acc);background:var(--accbg);color:var(--acc);font-weight:600}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:4px;background:var(--card);margin-bottom:16px}
-.seg button{font:inherit;font-weight:500;padding:8px 20px;border:0;border-radius:7px;background:transparent;color:var(--sub);cursor:pointer;min-height:38px}
-.seg button[aria-pressed=true]{background:var(--acc);color:var(--bg)}
-.pane{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
-.pane [data-ui]{min-height:340px}
-.cap{color:var(--sub);font-size:14px;margin-top:12px}
-.js .pane-w[hidden]{display:none}
+.ai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px)}
+.ai .intro{margin:0}
+.ai dl{margin:0}
+.ai dl div{padding:16px 0;border-top:1px solid var(--line)}
+.ai dl div:first-child{border-top:0;padding-top:4px}
+.ai dt{font-weight:600}
+.ai dd{margin:4px 0 0;color:var(--sub);font-size:16px}
 
-/* Training */
-.tr-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;break-inside:avoid}
-.panel h3{margin-bottom:18px}
-.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.big b{display:block;font-size:clamp(44px,5vw,60px);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--acc)}
+.uni{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:center;padding-bottom:48px;margin-bottom:48px;border-bottom:1px solid var(--line)}
+.uni h3,.teach h3{margin-bottom:12px}
+.uni p:last-child,.tp{color:var(--sub)}
+.courses{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.courses li{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:22px}
+.courses b{display:block;font-family:var(--hd);font-size:22px;white-space:nowrap;font-weight:600;letter-spacing:-.02em}
+.courses span{display:block;font-size:14px;color:var(--sub);margin-top:6px}
+.teach{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px)}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.big div{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:22px}
+.big b{display:block;font-family:var(--hd);font-size:clamp(40px,4.4vw,54px);font-weight:600;letter-spacing:-.03em;line-height:1}
 .big span{display:block;font-size:14px;color:var(--sub);margin-top:8px}
-.nps{margin-top:28px}
-.nps .bar{display:flex;height:10px;border-radius:99px;overflow:hidden;background:var(--line)}
-.nps .bar i{display:block;height:100%}
-.nps small{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--sub);margin-top:8px}
-.note{font-size:13px;color:var(--sub);margin-top:16px}
-.sc{display:grid;gap:14px}
+.sc{display:grid;gap:16px;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:26px;break-inside:avoid}
+.sc h3{font-size:17px;margin-bottom:4px}
 .sc .t{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:6px}
 .sc .t b{font-variant-numeric:tabular-nums;font-weight:600}
-.sc .tk{height:8px;border-radius:99px;background:var(--line)}
+.sc .tk{height:8px;border-radius:99px;background:var(--s2)}
 .sc .tk i{display:block;height:100%;border-radius:99px;background:var(--acc)}
-.sc .gap .tk i{background:var(--gap)}
-.sc .gap .t b{color:var(--gap)}
-.panel ul{margin:0;padding-left:1.15em;display:grid;gap:8px;color:var(--sub);font-size:15px}
-.panel ul li::marker{color:var(--acc)}
-.tr-grid .wide{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.sc .gap .tk i{background:var(--warn)}
+.sc .gap .t b{color:var(--warn)}
+.sc p{font-size:14px;color:var(--sub);margin-top:4px}
 
-/* After hours */
-.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.pc{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);display:flex;flex-direction:column;break-inside:avoid}
-.pc .th{aspect-ratio:16/10;background:var(--alt);border-bottom:1px solid var(--line);overflow:hidden}
-.pc .th img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.pc .pb{padding:20px;display:grid;gap:8px;align-content:start;flex:1}
-.pc .hd{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.st{font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--alt);color:var(--sub);white-space:nowrap}
-.st.live{background:light-dark(#dcf2e4,#123222);color:light-dark(#0f6a3a,#7fd6a3)}
-.pc p{font-size:14.5px;color:var(--sub)}
-.pc a{font-size:14px;font-weight:600;text-decoration:none}
-.pc a:hover{text-decoration:underline}
+.side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.side article{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;gap:10px;align-content:start;break-inside:avoid}
+.side .st{font-size:13px;color:var(--sub)}
+.side .st.live{color:var(--ok)}
+.side p{font-size:15.5px;color:var(--sub)}
+.side a{font-size:15px;font-weight:500;text-decoration:none}
+.side a:hover{text-decoration:underline}
+.also{color:var(--sub);font-size:15.5px;margin-top:24px;max-width:760px}
 
-/* More + kit */
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px)}
-.two h2{margin-bottom:24px}
-dl.more{margin:0}
-dl.more div{padding:14px 0;border-top:1px solid var(--line)}
-dl.more dt{font-weight:600}
-dl.more dd{margin:4px 0 0;color:var(--sub);font-size:15px}
-.kit div{padding:14px 0;border-top:1px solid var(--line)}
-.kit h3{font-size:15px;margin-bottom:8px}
-.kit ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
-.kit li{font-size:13px;padding:3px 10px;border-radius:6px;border:1px solid var(--line);color:var(--sub)}
-
-/* About */
-.about{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
-.bio{font-size:18px;line-height:1.6;color:var(--ink)}
-.bio+.bio{margin-top:16px;color:var(--sub)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
-.facts div{padding:16px;border:1px solid var(--line);border-radius:10px;font-size:13px;color:var(--sub)}
-.facts b{display:block;color:var(--ink);font-size:14px;font-weight:600;margin-bottom:2px}
-.cv h3{font-size:13px;font-weight:600;color:var(--sub);text-transform:none;margin:0 0 8px}
-.job{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:2px 16px;padding:12px 0;border-top:1px solid var(--line);break-inside:avoid}
-.job time{color:var(--sub);font-size:13.5px;padding-top:2px}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.bio p{color:var(--sub)}
+.bio p+p{margin-top:16px}
+.bio h2+p{color:var(--ink);font-size:19px;line-height:1.6}
+.kit{margin-top:28px;font-size:15px;color:var(--sub)}
+.kit b{color:var(--ink);font-weight:600;margin-right:6px}
+.kit p+p{margin-top:8px}
+.cv h3{font-size:15px;color:var(--sub);font-weight:500;margin-bottom:6px}
+.job{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:2px 16px;padding:12px 0;border-top:1px solid var(--line)}
+.job time{color:var(--sub);font-size:14px;padding-top:2px}
 .job b{font-weight:600;display:block}
-.job span{display:block;color:var(--sub);font-size:14.5px}
-.certs{list-style:none;margin:0 0 28px;padding:0}
-.certs li{padding:10px 0;border-top:1px solid var(--line);font-weight:500;font-size:15px}
-.certs small{display:block;color:var(--sub);font-weight:400;font-size:13.5px}
+.job span{display:block;color:var(--sub);font-size:15px}
+.certs{list-style:none;margin:0;padding:0}
+.certs li{padding:10px 0;border-top:1px solid var(--line);font-size:15.5px}
+.certs small{display:block;color:var(--sub);font-size:14px}
 
-/* Contact */
-.contact{background:var(--acc);color:var(--bg)}
+.contact{background:var(--s1)}
 .contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
-.contact p{opacity:.85;margin-top:8px;max-width:520px}
-.contact dl{margin:0;display:grid;grid-template-columns:auto auto;gap:6px 20px;font-size:15px}
-.contact dt{opacity:.75}
-.contact dd{margin:0;font-weight:600}
-.contact a{color:inherit}
-.contact .btn{background:var(--bg);color:var(--acc);border-color:var(--bg)}
-footer{padding:28px 0;font-size:14px;color:var(--sub)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer nav{display:flex;gap:20px}
-footer a{color:var(--sub);text-decoration:none}
-footer a:hover{color:var(--ink)}
+.contact p{color:var(--sub);margin-top:10px;max-width:520px}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:28px 0;font-size:14px;color:var(--sub);border-top:1px solid var(--line)}
 
-@media(max-width:900px){
+@media(max-width:860px){
  nav.top a:not(.btn){display:none}
  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
- .figs div:nth-child(3){border-left:0}
- .figs div:nth-child(n+3){border-top:1px solid var(--line)}
- .cases,.ba,.tr-grid,.two,.about{grid-template-columns:minmax(0,1fr)}
- .tr-grid .wide{grid-template-columns:minmax(0,1fr)}
- .proj{grid-template-columns:repeat(2,minmax(0,1fr))}
- .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .case,.ai,.teach,.about,.uni{grid-template-columns:minmax(0,1fr)}
+ .case:nth-of-type(even) .shot{order:0}
+ .shot{height:240px}
+ .side{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media(max-width:560px){
- .proj,.facts,.tabs{grid-template-columns:minmax(0,1fr)}
- .big{grid-template-columns:minmax(0,1fr)}
- .job{grid-template-columns:minmax(0,1fr)}
- .prev{height:220px}
-}
+@media(max-width:520px){.side,.courses{grid-template-columns:minmax(0,1fr)}.big{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
  @page{size:A4;margin:12mm}
- :root{color-scheme:light}
- body{font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
- nav.top,.seg,.tabs,.ba .cap{display:none}
+ :root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#fff;--s1:#f6f7f9;--s2:#eef0f3;--line:#dfe2e6;--ink:#15171a;--sub:#50565e;--acc:#1a5fc8;--accink:#fff;--ok:#137333;--warn:#b06000}
+ body{font-size:12.5px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ nav.top,.hero .row,.contact .row{display:none}
  section{padding-block:22px}
- .hero{padding-block:8px 20px}
- .js .pane-w[hidden]{display:none}
- .cases{gap:14px}
- .prev{height:200px}
- .contact{background:#fff;color:#111827;border-top:2px solid #12355b}
- .contact .btn{display:none}
+ .hero{padding-block:4px 16px}
+ .case{padding-block:20px}
+ .shot{height:210px}
 }
 </style>
 </head>
 <body>
 <nav class="top" aria-label="Sections">
   <div class="wrap">
-    <b>Jewel Gesim</b>
+    <b><i>JG</i>Jewel Gesim</b>
     <a href="#work">Work</a>
-    <a href="#training">Training</a>
-    <a href="#hours">Side projects</a>
+    <a href="#ai">AI agents</a>
+    <a href="#teaching">Teaching</a>
     <a href="#about">About</a>
     <a class="btn" href="#contact">Contact</a>
   </div>
@@ -243,106 +190,94 @@ footer a:hover{color:var(--ink)}
 
 <header class="hero">
   <div class="wrap">
-    <div class="lbl"><i></i>Power Platform architect · Cebu, Philippines</div>
+    <p class="role">AI Automation Architect, Power Platform. Based in Cebu, Philippines.</p>
     <h1>Jewel Cedrick Gesim</h1>
-    <p class="lede">I turn inbox-and-spreadsheet work into apps, flows and reports people actually use, ship them through proper pipelines, and teach teams to own them.</p>
+    <p class="lede">I design automation and AI solutions on Microsoft Power Platform. Most of my projects start as an inbox or a shared spreadsheet and end as an app or flow that a team runs on its own. At <b>Xerox</b> I also set up the deployment pipelines and training that let other teams build the same way.</p>
     <div class="row">
-      <a class="btn" href="mailto:jewel.gesim@gmail.com?subject=Project%20enquiry">Email me</a>
+      <a class="btn" href="mailto:jewel.gesim@gmail.com?subject=Hello%20Jewel">Email me</a>
       <a class="btn o" href="https://linkedin.com/in/jewel-gesim">LinkedIn</a>
-      <a class="btn o" href="Gesim_Portfolio.pdf">Download PDF</a>
-    </div>
-    <div class="figs">
-      <div><b>1,041</b><span>help-desk entries turned into 77 AI-ready articles</span></div>
-      <div><b>3,015</b><span>site photos filed into one searchable library</span></div>
-      <div><b>23</b><span>developers taught Python, rated 4.83 / 5</span></div>
-      <div><b>+89</b><span>Net Promoter Score from that course</span></div>
     </div>
   </div>
 </header>
 
 <main>
-<section class="alt" id="work">
+<section id="work">
   <div class="wrap">
-    <div class="sh"><h2>Selected work</h2><p>Enterprise, client and startup projects. Previews use sample data only.</p></div>
-    <div class="cases" id="cases"></div>
+    <div class="intro"><h2>Selected work</h2><p>Five projects from my work at Xerox and Lexmark and for a freelance client. The previews use sample data.</p></div>
+    <div id="cases"></div>
   </div>
 </section>
 
-<section id="before">
-  <div class="wrap">
-    <div class="ba">
-      <div>
-        <div class="sh"><h2>Before and after</h2><p>Most of my work starts as an email chain or a shared spreadsheet. Pick a process, then switch between before and after.</p></div>
-        <div class="tabs" id="pick" role="group" aria-label="Process"></div>
-      </div>
-      <div>
-        <div class="seg" role="group" aria-label="Show">
-          <button type="button" data-v="before" aria-pressed="false">Before</button>
-          <button type="button" data-v="after" aria-pressed="true">After</button>
-        </div>
-        <div id="panes"></div>
-      </div>
+<section id="ai">
+  <div class="wrap ai">
+    <div class="intro">
+      <h2>Building with AI agents</h2>
+      <p>Most of my build work now runs through an AI coding agent, Claude Code, connected to Microsoft and data tools over the Model Context Protocol (MCP).</p>
+      <p>The agent handles the repetitive parts. I decide the design, review every change before it is published, and release through the same DEV, TEST and PROD pipelines as any other work.</p>
     </div>
+    <dl>
+      <div><dt>Power Automate</dt><dd>Builds and edits flows, validates them, and reads run history to find out why a run failed. Every change is previewed before it goes live, with a backup to roll back to.</dd></div>
+      <div><dt>Power Apps</dt><dd>Writes canvas app screens as Power Fx YAML and pushes them into a live Studio session. I re-sync and compare after each push, then save and publish myself.</dd></div>
+      <div><dt>Databricks</dt><dd>Queries warehouse tables in plain language while I explore data. I set up its sign-in, and demos use synthetic data only.</dd></div>
+      <div><dt>Microsoft 365</dt><dd>Searches mail, Teams and SharePoint for context and drafts messages. Nothing is sent without my approval.</dd></div>
+    </dl>
   </div>
 </section>
 
-<section class="alt" id="training">
+<section id="teaching">
   <div class="wrap">
-    <div class="sh"><h2>Training results</h2><p>Python Crash Course for Power Platform developers, which I designed and taught: 7 weeks, 23 participants, post-training survey with 18 responses (78%).</p></div>
-    <div class="tr-grid">
-      <div class="panel">
+    <div class="intro"><h2>Teaching</h2><p>I've taught programming at a university and inside a company.</p></div>
+    <div class="uni">
+      <div>
+        <p class="where">University of Cebu, 2024 to 2026</p>
+        <h3>College instructor, part-time</h3>
+        <p>I taught first-year Information Technology and Computer Science students alongside my full-time work, at the same university where I earned my degree.</p>
+      </div>
+      <ul class="courses">
+        <li><b>Java</b><span>Object-oriented programming</span></li>
+        <li><b>C</b><span>Programming fundamentals</span></li>
+        <li><b>Lean Startup</b><span>Methodology for testing product ideas</span></li>
+      </ul>
+    </div>
+    <div class="teach">
+      <div>
+        <p class="where">Xerox, 2026</p>
+        <h3>Python for Power Platform developers</h3>
+        <p class="tp">I designed and taught a seven-week course for 23 developers moving from low-code into data and automation work. Each lesson tied a Python idea to flow logic they already knew. Eighteen of them answered the follow-up survey.</p>
         <div class="big">
-          <div><b>4.83</b><span>Overall satisfaction out of 5. Fifteen of 18 gave a 5, the rest a 4.</span></div>
-          <div><b>+89</b><span>Net Promoter Score. Likelihood to recommend averaged 9.72 / 10.</span></div>
+          <div><b>4.83</b><span>average satisfaction out of 5, with no score below 4</span></div>
+          <div><b>+89</b><span>Net Promoter Score from 16 promoters, 2 passives and no detractors</span></div>
         </div>
-        <div class="nps">
-          <div class="bar" role="img" aria-label="16 promoters, 2 passives, 0 detractors"><i style="width:88.9%;background:var(--acc)"></i><i style="width:11.1%;background:#a9b3c1"></i></div>
-          <small><span>16 promoters</span><span>2 passives</span><span>0 detractors</span></small>
-        </div>
-        <p class="note">Nobody chose "Disagree" on any rating statement.</p>
       </div>
-      <div class="panel">
-        <h3>Scores by area, out of 5</h3>
-        <div class="sc" id="scores"></div>
-        <p class="note">Bars run from 1 to 5. Orange marks the gap I'm closing next.</p>
-      </div>
-      <div class="panel wide">
-        <div><h3>What participants liked most</h3><ul><li>Hands-on exercises and examples</li><li>Relevance to real work: automating tasks, cleaning data</li><li>Interactive, engaging sessions</li><li>Clear explanations, even for beginners</li></ul></div>
-        <div><h3>What I'm changing for the next run</h3><ul><li>A practice block on each participant's own work, to lift readiness to apply (3.89)</li><li>Materials shared a day ahead, software set up before session one</li><li>A short primer for people who have never coded</li></ul></div>
-      </div>
+      <div class="sc" id="scores"></div>
     </div>
   </div>
 </section>
 
-<section id="hours">
+<section id="side">
   <div class="wrap">
-    <div class="sh"><h2>Built after hours</h2><p>My own products and games. Web first, no installs, sized to run on a free plan until they earn their keep.</p></div>
-    <div class="proj" id="hlist"></div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap two">
-    <div><h2>More builds</h2><dl class="more" id="morelist"></dl></div>
-    <div><h2>Toolkit</h2><div class="kit" id="kit"></div></div>
+    <div class="intro"><h2>Outside work</h2><p>I build my own products on evenings and weekends, mostly web apps on Firebase that cost nothing to run until they have users.</p></div>
+    <div class="side" id="sidelist"></div>
   </div>
 </section>
 
 <section id="about">
   <div class="wrap about">
-    <div>
-      <h2 style="margin-bottom:20px">About</h2>
-      <p class="bio">Jewel Cedrick Gesim designs Microsoft 365 and Power Platform solutions at Xerox, builds field apps for a construction client, and helps run SKLoud, a civic-tech startup for youth councils. Before that: automation at Lexmark and teaching programming at the University of Cebu.</p>
-      <p class="bio">The pattern is the same everywhere: sit with the people doing the manual work, prototype on real data within days, ship it through proper pipelines, then write it down and teach the team to own it.</p>
-      <div class="facts">
-        <div><b>Cebu, Philippines</b>Working remotely, UTC+8</div>
-        <div><b>Building since 2020</b>B.S. Computer Science, cum laude</div>
-        <div><b>Email</b>Replies within a day</div>
+    <div class="bio">
+      <h2 style="margin-bottom:22px">About</h2>
+      <p>I work on Microsoft 365 and Power Platform solutions at Xerox and build field apps for a construction contractor on the side.</p>
+      <p>Before Xerox I led automation projects at Lexmark and taught programming part-time at the University of Cebu, where I also earned my computer science degree.</p>
+      <p>I like to sit with the people doing the manual work first, get something working on real data within a few days, and write it down well enough that the team can own it after I leave.</p>
+      <div class="kit">
+        <p><b>Power Platform</b>Power Apps, Power Automate, Power BI, Copilot Studio, Dataverse, Pipelines</p>
+        <p><b>AI and data</b>MCP, Claude Code, Azure AI Foundry, Python, SQL, Databricks</p>
+        <p><b>Web and games</b>TypeScript, React, Firebase, Microsoft Graph, HTML5 canvas, Luau</p>
+        <p><b>Teaching</b>Java, C, Python, Lean Startup</p>
       </div>
     </div>
     <div class="cv">
       <h3>Experience</h3>
-      <div id="jobs" style="margin-bottom:28px"></div>
+      <div id="jobs" style="margin-bottom:32px"></div>
       <h3>Education and certifications</h3>
       <ul class="certs" id="certs"></ul>
     </div>
@@ -353,149 +288,85 @@ footer a:hover{color:var(--ink)}
 <section class="contact" id="contact">
   <div class="wrap">
     <div>
-      <h2>Let's build something</h2>
-      <p>Power Platform architecture, automation and AI projects, or a web app that needs to ship.</p>
+      <h2>Get in touch</h2>
+      <p>I'm open to conversations about Power Platform architecture and AI automation work. Email is the fastest way to reach me: jewel.gesim@gmail.com</p>
     </div>
-    <dl>
-      <dt>Email</dt><dd><a href="mailto:jewel.gesim@gmail.com">jewel.gesim@gmail.com</a></dd>
-      <dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/jewel-gesim">linkedin.com/in/jewel-gesim</a></dd>
-      <dt>Based in</dt><dd>Cebu, Philippines · UTC+8</dd>
-    </dl>
-    <a class="btn" href="mailto:jewel.gesim@gmail.com?subject=Project%20enquiry">Email me</a>
+    <div class="row">
+      <a class="btn" href="mailto:jewel.gesim@gmail.com?subject=Hello%20Jewel">Email me</a>
+      <a class="btn o" href="https://linkedin.com/in/jewel-gesim">LinkedIn</a>
+    </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Jewel Cedrick Gesim</span>
-    <nav aria-label="Footer"><a href="mailto:jewel.gesim@gmail.com">Email</a><a href="https://linkedin.com/in/jewel-gesim">LinkedIn</a><a href="Gesim_Portfolio.pdf">PDF</a></nav>
-  </div>
-</footer>
+<footer><div class="wrap">Jewel Cedrick Gesim, Cebu, Philippines. 2026.</div></footer>
 
 <script>
 {
-document.documentElement.classList.add('js');
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const ui={
- gates:`<div data-ui><div class="h">Release: Finance intake app v1.4</div><div class="pipe"><div>DEV · done</div><div>TEST · done</div><div class="w">PROD</div></div><div class="c"><b>Production gate</b><span class="wait">Waiting for release document approval</span><span class="s">Release note v1.4 · submitted to architecture board</span></div><div class="c"><b>Environment variables</b><span class="s">SharePoint site, mailbox and approver group set per stage</span></div></div>`,
- kb:`<div data-ui><div class="h">Knowledge rebuild</div><div class="s">Nightly run · 77 articles · finished in 3 min 04 s</div><div class="art">How do I request access to a shared mailbox? <span class="pill gr">updated</span></div><div class="art">Laptop won't connect to the office VPN</div><div class="art">Ordering a replacement monitor <span class="pill gr">updated</span></div><div class="art">Resetting multi-factor sign-in</div><div class="art">Where do I report a phishing email?</div></div>`,
- ask:`<div data-ui><div class="h">Ask your data</div><div class="q">Which region's days-to-pay rose most last quarter?</div><div class="c"><span>Days sales outstanding rose most in <b>North</b>: 41 → 52 days.</span></div><div class="bars"><div class="x"><span>North</span><i style="width:100%"></i><span>52</span></div><div><span>East</span><i style="width:74%"></i><span>39</span></div><div><span>Central</span><i style="width:68%"></i><span>36</span></div><div><span>West</span><i style="width:61%"></i><span>32</span></div></div></div>`,
- credit:`<div data-ui><div class="h">Credit block forecast</div><div class="s">Projected days until each block rule fires</div><table><thead><tr><th>Customer</th><th>Rule</th><th class="num">Days</th></tr></thead><tbody><tr class="hot"><td>Account 1043</td><td>Overdue &gt; 60</td><td class="num">8</td></tr><tr><td>Account 2217</td><td>Credit limit</td><td class="num">13</td></tr><tr><td>Account 0981</td><td>Overdue &gt; 60</td><td class="num">21</td></tr><tr><td>Account 3302</td><td>Dunning level</td><td class="num">27</td></tr><tr><td>Account 1580</td><td>Credit limit</td><td class="num">34</td></tr></tbody></table></div>`,
- ocr:`<div data-ui><div class="h">Authorization letters</div><div class="scan"><div class="paper"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><table><tbody><tr><th>Rotation</th><td>Corrected 90°</td></tr><tr><th>Customer</th><td>Sample Trading Co.</td></tr><tr><th>Letter date</th><td>12 Mar 2026</td></tr><tr><th>Amount</th><td class="num">48,200.00</td></tr><tr><th>Signed</th><td class="ok">Yes</td></tr></tbody></table></div></div>`,
- field:`<div data-ui><div class="h">Deliveries · November</div><div class="cal"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><span>10</span><span class="d">11</span><span>12</span><span class="d">13</span><span class="t">14</span><span>15</span><span>16</span><span class="d">17</span><span>18</span><span class="d">19</span><span class="d">20</span><span>21</span><span>22</span><span>23</span></div><div class="c"><b>20261114-DT-0042</b><span>Sample job · Riverside clinic</span><span class="s">Thu 7:00 AM · rebar and forms</span><span class="ok">Accepted · 3 photos on completion</span></div></div>`,
- sk:`<div data-ui><div class="h">Council dashboard</div><div class="s">Sample council · fiscal year 2026</div><div class="bars"><div class="x"><span>Budget</span><i style="width:100%"></i><span>100%</span></div><div><span>Spent</span><i style="width:62%"></i><span>62%</span></div><div><span>Events</span><i style="width:45%"></i><span>18</span></div></div><div class="c"><b>Facility reservation</b><span class="s">Covered court · Sat 2:00 PM · youth league</span><span class="ok">Approved</span></div><div class="c"><b>Year-end recap</b><span class="s">Story deck ready to share with the barangay</span></div></div>`
+ gates:`<div data-ui><div class="h">Finance intake app, release 1.4</div><div class="pipe"><div>DEV done</div><div>TEST done</div><div class="w">PROD</div></div><div class="c"><b>Production gate</b><span class="wait">Waiting for release document approval</span><span class="s">Submitted to the architecture board</span></div><div class="c"><b>Environment variables</b><span class="s">Site, mailbox and approver group set for each stage</span></div></div>`,
+ kb:`<div data-ui><div class="h">Knowledge rebuild</div><div class="s">Nightly run, 77 articles, finished in 3 min 04 s</div><div class="art">How do I request access to a shared mailbox? <span class="pill">updated</span></div><div class="art">Laptop won't connect to the office VPN</div><div class="art">Ordering a replacement monitor <span class="pill">updated</span></div><div class="art">Resetting multi-factor sign-in</div><div class="art">Where do I report a phishing email?</div></div>`,
+ field:`<div data-ui><div class="h">Deliveries, November</div><div class="cal"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><span>10</span><span>11</span><span>12</span><span>13</span><span class="t">14</span><span>15</span><span>16</span></div><div class="c"><b>Ticket 20261114-DT-0042</b><span>Riverside clinic, rebar and forms</span><span class="s">Thursday 7:00 AM, gate code on the ticket</span><span class="ok">Accepted by the driver at 6:41 AM</span></div><div class="c"><b>Photo library</b><span class="s">Filter by job, category and colour</span></div></div>`,
+ disp:`<div data-ui><div class="h">My open lines, North America</div><div class="s">Sample account, 4 of 37 lines shown</div><table><thead><tr><th></th><th>Serial</th><th>Part</th><th>Disposition</th></tr></thead><tbody><tr><td>☑</td><td>7016-SMP-0142</td><td>MX622</td><td>Billing</td></tr><tr><td>☑</td><td>7016-SMP-0157</td><td>MX622</td><td>Billing</td></tr><tr><td>☐</td><td>4600-SMP-0880</td><td>CX725</td><td></td></tr><tr><td>☐</td><td>4600-SMP-0913</td><td>CX725</td><td></td></tr></tbody></table><div class="c"><b>Request REQ-20261202-0931</b><span class="wait">Waiting for approval</span><span class="s">Approver, account manager and submitter on one email thread</span></div></div>`,
+ ocr:`<div data-ui><div class="h">Authorization letters</div><div class="scan"><div class="paper"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><table><tbody><tr><th>Rotation</th><td>Corrected 90°</td></tr><tr><th>Customer</th><td>Sample Trading Co.</td></tr><tr><th>Letter date</th><td>12 Mar 2026</td></tr><tr><th>Amount</th><td class="num">48,200.00</td></tr><tr><th>Signed</th><td class="ok">Yes</td></tr></tbody></table></div><div class="c"><b>fields.yaml</b><span class="s">New fields are added here</span></div></div>`
 };
 
 const cases=[
- {n:'Release gates',m:'Governance and ALM · Xerox · 2026',ui:'gates',
-  p:'Teams built apps and flows straight in shared environments, with no standard way to reach production or prove they were documented.',
-  b:'Set up solutions, environment variables and Power Platform Pipelines across nine workstreams, plus a documentation hub whose gate flow blocks a production deploy until the release document is approved. Then ran a four-session workshop series so architects can do it themselves.',
-  s:['Power Platform Pipelines','Dataverse','Canvas app','SharePoint','Power Automate'],
-  w:'A repeatable DEV → TEST → PROD path, with the production gate live in pilot.'},
- {n:'Help desk to AI',m:'AI enablement · Xerox · 2026',ui:'kb',
-  p:'An internal AI help agent needed clean documents, but the source was a 1,000-row SharePoint list that changes every week.',
-  b:'Wrote a Python generator that groups 1,041 help options into 77 structured articles and PDFs, then rebuilt it as three flows: a nightly full rebuild, and change and delete triggers that regenerate only the affected documents.',
-  s:['Python','Power Automate','SharePoint','HTML to PDF','Copilot agents'],
-  w:'The knowledge source stays current on its own; a full rebuild takes about 3 minutes.'},
- {n:'Field ops suite',m:'Client work · construction · 2025–26',ui:'field',
-  p:'A construction contractor ran job submissions, deliveries and site photos through email, shared folders and paper.',
-  b:'Took over and hardened their Power Apps: a delivery app with a calendar, tickets, accept-and-complete with photos and a version gate; accessibility issues cut from 487 to 2. Built a photo library with batch tagging and imported a 3,015-photo backlog. Now leading a React and TypeScript project hub on Microsoft Graph, with no server.',
-  s:['Power Apps','Power Automate','SharePoint','React','TypeScript','Microsoft Graph'],
-  w:'One place for the job lifecycle, from award to closeout, on the Microsoft 365 the company already pays for.'},
- {n:'Youth council platform',m:'SKLoud · civic tech · 2024–26',ui:'sk',
-  p:'Sangguniang Kabataan councils plan budgets, run events and report spending on paper, and the youth they serve rarely see where funds went.',
-  b:'Shipped features in the Nuxt app used by more than 100 councils: youth organizations, facility reservations with charts, and a year-end recap story deck. Built the Aurora early-access site with A/B-tested headlines, a tested pricing engine, the leadership hub, and the product video.',
-  s:['Nuxt','Vue','TypeScript','Firebase','Unit tests'],
-  w:'More than 10,000 verified youth on the platform, backed by ₱2.9M in DOST-PCIEERD funding.'},
- {n:'Ask your data',m:'Data and analytics · 2026',ui:'ask',
-  p:'Leadership wanted to compare natural-language analytics on Databricks with the Power BI estate, without waiting on IT for data access.',
-  b:'Generated a realistic 3.7-million-row synthetic order-to-cash dataset with ten hidden business stories, then built a tuned Genie space and an AI/BI dashboard, all scripted through the Databricks CLI.',
-  s:['Databricks','Genie','SQL','Python'],
-  w:'A live, self-serve demo leaders can question in plain English.'},
- {n:'Credit early warning',m:'Finance ops · Lexmark · 2025',ui:'credit',
-  p:'The credit team found out about blocks only after the ERP applied them, too late to act.',
-  b:'Turned three ERP blocking rules into a day-by-day forward projection of each customer\'s payment lateness, first in Python, then in the Power BI model with a customer drill-through.',
-  s:['Power BI','DAX','Python','SAP data'],
-  w:'Flags at-risk accounts 7 to 10 days ahead.'},
- {n:'Letter reader',m:'Document AI · 2026',ui:'ocr',
-  p:'Scanned PDFs with no text layer, often rotated, were being keyed into Excel by hand.',
-  b:'Built a folder-watching OCR pipeline that detects rotation and extracts fields and tables from a YAML config. Now exploring Claude on Microsoft Foundry for the cloud version.',
-  s:['Python','OCR','YAML','Azure AI Foundry'],
-  w:'A new field is a config change, not a code change.'}
+ {ui:'gates',w:'Xerox, 2026',t:'Release gates for nine workstreams',
+  p:['Teams were building apps and flows directly in shared environments, and nobody could say what had been documented before it reached production.',
+     'I moved them to solutions with environment variables and Power Platform Pipelines, then built a documentation hub whose gate holds each production deployment until its release document is approved. I also wrote and ran a four-session workshop series so architects in each workstream can follow the process themselves.'],
+  o:'Trial deployments now go from DEV to TEST on the new path, and the production gate is live for the pilot solutions.',
+  k:'Power Platform Pipelines, Dataverse, Power Apps, Power Automate, SharePoint'},
+ {ui:'kb',w:'Xerox, 2026',t:'Help desk content for an AI agent',
+  p:['Our internal AI help agent needed clean source documents, but the content lived in a SharePoint list of more than a thousand help options that people edit every week.',
+     'I wrote a Python generator that turns the 1,041 entries into 77 structured articles, then rebuilt it as three Power Automate flows. One rebuilds everything each night, and the other two regenerate only the documents touched by an edit or a deletion.'],
+  o:'The agent\'s knowledge stays current without anyone maintaining it. A full rebuild takes about three minutes.',
+  k:'Python, Power Automate, SharePoint, Copilot agents'},
+ {ui:'field',w:'Freelance client, construction, 2025 to 2026',t:'Field operations for a contractor',
+  p:['The client ran deliveries, job submissions and site photos through email threads, shared folders and paper.',
+     'I took over their Power Apps and rebuilt the delivery app around a calendar and tickets, with driver acceptance and completion photos, and brought its accessibility issues down from 487 to 2. I also built a photo library with batch tagging and moved a backlog of 3,015 photos into it. I\'m now leading a React and TypeScript project hub that works directly with SharePoint through Microsoft Graph.'],
+  o:'Deliveries and photos now live in one place, on the Microsoft 365 licences the company already pays for.',
+  k:'Power Apps, Power Automate, SharePoint, React, TypeScript, Microsoft Graph'},
+ {ui:'disp',w:'Lexmark, 2026',t:'Device disposition requests across four regions',
+  p:['Account managers in four regions have to decide what happens to each open device line on their accounts: write it off, transfer it, return it, bill it, or ship and bill it. Each choice has its own form and needs an approval.',
+     'I rebuilt their request app as a responsive canvas app over a SharePoint tracker of about 15,000 lines. Managers filter their open lines, choose a disposition and fill in one of 13 region-specific forms. Approvers decide inside the app, and every step replies on the same email thread. The 22 screens are generated from Python so changes stay consistent, and I removed a premium dependency so every user can run it on a standard licence.'],
+  o:'The app is live for write-offs and billing, and the next release opens the other three dispositions.',
+  k:'Power Apps, Power Fx, SharePoint, Office 365 Outlook, Python'},
+ {ui:'ocr',w:'Lexmark and Xerox',t:'Reading scanned authorization letters',
+  p:['Letters of authorization arrived as scanned PDFs with no text layer, often rotated, and someone typed each one into Excel.',
+     'I built a Python pipeline that watches a folder, detects the page rotation, reads the letter with OCR, and appends the header fields and line items to a shared workbook. The fields are defined in a YAML file, so supporting a new field or letter layout doesn\'t need code changes. I\'m now testing a cloud version that uses Claude on Microsoft Foundry.'],
+  o:'Letters are processed as soon as they land in the folder, and failed files are set aside for a person to check.',
+  k:'Python, OCR, YAML, Excel, Azure AI Foundry'}
 ];
-$('#cases').innerHTML=cases.map(c=>`<article class="case"><div class="prev" aria-hidden="true">${ui[c.ui]}</div><div class="cb"><div class="meta">${esc(c.m)}</div><h3>${esc(c.n)}</h3><p><b>Problem.</b> ${esc(c.p)}</p><p><b>What I built.</b> ${esc(c.b)}</p><ul class="chips">${c.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="res">${esc(c.w)}</p></div></article>`).join('');
+$('#cases').innerHTML=cases.map(c=>`<article class="case"><div class="shot" aria-hidden="true">${ui[c.ui]}</div><div><p class="where">${esc(c.w)}</p><h3>${esc(c.t)}</h3>${c.p.map(x=>`<p>${esc(x)}</p>`).join('')}<p class="out">${esc(c.o)}</p><p class="tools">${esc(c.k)}</p></div></article>`).join('');
 
-const procs=[
- {n:'Delivery requests',
-  before:`<div data-ui class="mail"><div class="h">Inbox · 14 unread</div><div class="ln"><b>RE: RE: delivery thurs??</b><span class="s">6:52 AM</span><span class="s">Which site is this for? Driver says gate is locked</span></div><div class="ln"><b>FW: rebar drop</b><span class="s">Wed</span><span class="s">Can someone confirm the time, PM is out</span></div><div class="ln"><b>delivery pics</b><span class="s">Wed</span><span class="s">IMG_2231.HEIC (attached twice)</span></div><div class="ln"><b>RE: schedule for next week</b><span class="s">Tue</span><span class="s">See the spreadsheet, tab 3, row 41</span></div></div>`,
-  after:`<div data-ui><div class="h">Delivery ticket</div><div class="c"><b>20261114-DT-0042</b><span>Sample job · Riverside clinic</span><span class="s">Thursday 14 Nov, 7:00 AM · rebar and forms</span><span class="s">Site contact on the ticket, gate code included</span></div><div class="c"><span class="ok">Accepted by the driver · 6:41 AM</span><span class="s">Completed with 3 photos · PM notified by email</span></div><div class="c"><b>Calendar</b><span class="s">Every delivery for the week on one screen, searchable by ticket, job or PM</span></div></div>`,
-  cap:'Construction client: Power Apps delivery app, SharePoint lists, Power Automate.'},
- {n:'Payment files',
-  before:`<div data-ui><div class="h">payments_MASTER_final(3).xlsx</div><table><thead><tr><th>Country</th><th>Ref</th><th class="num">Amount</th></tr></thead><tbody><tr><td>PH </td><td>INV-2231</td><td class="num">12,400</td></tr><tr><td>Philippines</td><td>inv 2232</td><td class="num">8,950.5</td></tr><tr><td>MY</td><td>INV-2233</td><td class="num">—</td></tr><tr><td>SG</td><td>INV-2234</td><td class="num">3,100</td></tr><tr><td>ph</td><td>INV-2235</td><td class="num">27,000</td></tr></tbody></table><div class="s">Split by hand into one file per country, every month</div></div>`,
-  after:`<div data-ui><div class="h">Shared mailbox · auto-reply</div><div class="c"><b>RE: November payment file</b><span>Split and cleaned into 6 country workbooks, attached.</span><span class="s">2 rows had no amount and are listed in the summary tab.</span><span class="ok">Sent 9:02 AM, 4 minutes after your email</span></div><div class="c"><b>How it runs</b><span class="s">Email trigger → Office Script cleans and splits → reply from the shared mailbox</span></div></div>`,
-  cap:'Lexmark: Power Automate and Office Scripts, monthly and hands-free.'},
- {n:'Site photos',
-  before:`<div data-ui><div class="h">Shared drive › Photos › misc › NEW</div><div class="art">IMG_4471.JPG</div><div class="art">IMG_4471 (1).JPG</div><div class="art">photo from Mark.jpeg</div><div class="art">riverside final final.png</div><div class="art">Screenshot 2026-03-02.png</div><div class="s">3,015 files, no tags. Finding a finished brick facade for a proposal took an afternoon.</div></div>`,
-  after:`<div data-ui><div class="h">Photo library</div><div><span class="pill">Job: any</span> <span class="pill or">Exterior</span> <span class="pill or">Brick red</span> <span class="pill gr">Proposal-ready</span></div><div class="c"><b>Riverside clinic · Exterior</b><span class="s">Brick red · finished · proposal-ready</span></div><div class="c"><b>Harbor offices · Exterior</b><span class="s">Brick red · finished · proposal-ready</span></div><div class="c"><b>Add photos</b><span class="s">Tag a whole batch once; the upload flow files and names them</span></div></div>`,
-  cap:'Construction client: Power Apps photo library over a SharePoint library, 3,015 photos imported.'}
-];
-let pi=0,view='after';
-const pick=$('#pick'),panes=$('#panes');
-pick.innerHTML=procs.map((p,i)=>`<button type="button" aria-pressed="${!i}" data-i="${i}">${p.n}</button>`).join('');
-panes.innerHTML=procs.map((p,i)=>['before','after'].map(v=>`<div class="pane-w" data-p="${i}" data-v="${v}"${i||v!=='after'?' hidden':''}><div class="pane">${p[v]}</div><p class="cap">${v==='before'?'Before':'After'} · ${esc(p.cap)}</p></div>`).join('')).join('');
-const showBA=()=>{panes.querySelectorAll('.pane-w').forEach(el=>el.hidden=!(+el.dataset.p===pi&&el.dataset.v===view));pick.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===pi));document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view))};
-pick.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pi=+b.dataset.i;view='before';showBA()});
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.v;showBA()}));
+const scores=[['Trainer',4.86],['Content',4.73],['Setup and logistics',4.64],['Confidence using Python',4.22],['Ready to apply it at work',3.89,1]];
+$('#scores').innerHTML=`<h3>Scores by area, out of 5</h3>`+scores.map(([t,v,g])=>`<div class="${g?'gap':''}"><div class="t"><span>${t}</span><b>${v.toFixed(2)}</b></div><div class="tk"><i style="width:${((v-1)/4*100).toFixed(1)}%"></i></div></div>`).join('')+`<p>Readiness to apply was the lowest score, so the next run adds practice time on each participant's own processes and sends materials a day ahead.</p>`;
 
-const scores=[['Trainer',4.86],['Content',4.73],['Setup and logistics',4.64],['Confidence using Python',4.22],['Readiness to apply at work',3.89,1]];
-$('#scores').innerHTML=scores.map(([t,v,g])=>`<div class="${g?'gap':''}"><div class="t"><span>${t}</span><b>${v.toFixed(2)}</b></div><div class="tk"><i style="width:${((v-1)/4*100).toFixed(1)}%"></i></div></div>`).join('');
-
-const hours=[
- ['Salo Moments','Live','img/salo.jpg','Salo Moments landing page','My own business for Filipino weddings, debuts and christenings. Personal RSVP links open with an envelope animation and feed one guest list; guests will add photos by QR into a shared album. React, Vite and Firebase.','https://salo-moments.web.app','salo-moments.web.app'],
- ['Folklore Hunters','In development','img/folklore.jpg','Folklore Hunters title screen','A survivor-style game set in Philippine folklore, heading to the Play Store and App Store. Story chapters, a daily night with a new twist, and characters drawn and animated in code on an HTML5 canvas.'],
- ['Brain Beasts','Private test','img/brainbeasts.jpg','Brain Beasts in Roblox','A Roblox creature-collector for kids aged 7 to 10. Catch and power up beasts by answering quick math and English questions, solo or in co-op raids; questions adapt to each player. Luau, built with Rojo.'],
- ['The Card Box','Live','img/cardbox.jpg','The Card Box study hub home page','A study hub built for a psychology class: flashcards, quizzes, matching and sorting games per chapter, with progress saved on each device. 113 cards across two chapters so far.','https://card-box-study.web.app','card-box-study.web.app'],
- ['Little Steps','Prototype','img/littlesteps.jpg','Little Steps home screen','Math and English practice for Thai and Chinese grade-schoolers. Children try first, get feedback on the exact mistake, fill in guided steps, then retry a twin question. English, Thai and Chinese interface.'],
- ['Anito','Prototype','img/anito.jpg','Anito title screen','An offline auto-battler: draft spirits from four folklore tribes and win ten battles before you lose five lives. Built for players on prepaid data, with team codes to fight a friend\'s lineup offline.'],
- ['Huddle Up','Live','','','Party games played on phones and joined by PIN: a hidden-object race, snakes and ladders, and Rambol sa Isla, a turn-based artillery game for up to 10 players with live sync.','https://huddle-up-games.web.app','huddle-up-games.web.app']
+const side=[
+ ['Salo Moments','Live','My event business for Filipino weddings, debuts and christenings. Guests get personal RSVP links that feed one guest list, and a shared photo album by QR code is on the way.','https://salo-moments.web.app','salo-moments.web.app'],
+ ['Huddle Up','Live','A set of party games a group plays on their phones after entering a PIN: a hidden-object race, snakes and ladders, and a random name picker.','https://huddle-up-games.web.app','huddle-up-games.web.app'],
+ ['Folklore Hunters','In development','A survival game set in Philippine folklore, heading to the Play Store and App Store. It has story chapters, a nightly twist and characters drawn and animated in code.'],
+ ['Brain Beasts','Private test','A Roblox creature collector for kids aged 7 to 10. Players catch and power up beasts by answering math and English questions that adjust to each child.'],
+ ['The Card Box','Live','A study hub for a psychology class, with flashcards, quizzes and matching games for each chapter. It has 113 cards across two chapters so far.','https://card-box-study.web.app','card-box-study.web.app'],
+ ['Little Steps','Prototype','Math and English practice for Thai and Chinese grade-schoolers. Children try a question first, get feedback on their exact mistake, then retry a similar one.']
 ];
-$('#hlist').innerHTML=hours.map(h=>`<article class="pc">${h[2]?`<div class="th"><img src="${h[2]}" alt="${esc(h[3])}" loading="lazy"></div>`:''}<div class="pb"><div class="hd"><h3>${esc(h[0])}</h3><span class="st${h[1]==='Live'?' live':''}">${esc(h[1])}</span></div><p>${esc(h[4])}</p>${h[5]?`<a href="${h[5]}">${h[6]} →</a>`:''}</div></article>`).join('');
-document.querySelectorAll('.pc .th img').forEach(im=>{const gone=()=>im.parentElement.remove();im.addEventListener('error',gone);if(im.complete&&!im.naturalWidth)gone()});
-
-const more=[
- ['Analyst survey platform','Canvas app and flows moved across tenants, with an admin "view as" mode and HTML email campaigns; ran live for about 70 process analysts.'],
- ['Solutions tracker with Ask AI','Canvas app over a SharePoint list of about 240 reports, flows and apps, with a migration view and a chat panel wired to an LLM through a flow.'],
- ['Disposition and billing app','Mobile approval app with approver routing and a test-as-user mode, plus a cross-tenant migration plan with email-alias mapping.'],
- ['Job submission app','Hardened a client\'s job intake and approval app: delegation fixes, soft-delete user management, and accessible labels on about 240 controls.'],
- ['Governance app redesign','Rebuilt a global governance tracker into one screen with popup edit forms, required-field validation and derived region lookups.'],
- ['Sprint capacity planner','Turned a scrum team\'s capacity spreadsheet into a web app, fixing several date and allocation errors in the original.']
-];
-$('#morelist').innerHTML=more.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('');
-const kit=[
- ['Power Platform',['Power Apps','Power Fx','Power Automate','Power BI','DAX','Copilot Studio','Dataverse','Pipelines']],
- ['Microsoft 365',['SharePoint','Teams','Outlook','Office Scripts','Graph API','Entra ID']],
- ['AI',['Copilot Studio agents','Azure AI Foundry','Claude and GPT APIs','Prompt design','Document extraction']],
- ['Data',['Python','pandas','OCR','SQL','Databricks','Genie']],
- ['Web and games',['JavaScript','TypeScript','React','Vue / Nuxt','Firebase','Node.js','HTML5 canvas','Luau','Git']],
- ['Ways of working',['Solution architecture','ALM','Agile / SAFe','Scrum master','Project management','Workshops']]
-];
-$('#kit').innerHTML=kit.map(([t,a])=>`<div><h3>${t}</h3><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+$('#sidelist').innerHTML=side.map(h=>`<article><span class="st${h[1]==='Live'?' live':''}">${esc(h[1])}</span><h3>${esc(h[0])}</h3><p>${esc(h[2])}</p>${h[3]?`<a href="${h[3]}">${h[4]}</a>`:''}</article>`).join('');
 
 const jobs=[
- ['Mar 2026 – now','DX Solutions Architect','Xerox · AI use cases with Copilot Studio and Azure AI, Power Platform architecture, ALM rollout'],
- ['2024 – now','Chief Operating Officer','SKLoud · civic-tech platform for Sangguniang Kabataan councils'],
- ['Part-time','Power Platform Developer','Freelance · apps, flows and a project hub for a construction contractor'],
- ['Aug 2024 – Mar 2026','DX Automations Project Manager','Lexmark · automation workflows and dashboards with Power Platform and Python'],
- ['Aug 2024 – 2026','College Instructor, part-time','University of Cebu · Java OOP, C programming, Lean Startup']
+ ['2026 to now','DX Solutions Architect','Xerox'],
+ ['Part-time','Power Platform Developer','Freelance, construction client'],
+ ['2024 to 2026','DX Automations Project Manager','Lexmark'],
+ ['2024 to 2026','College Instructor, part-time','University of Cebu']
 ];
 $('#jobs').innerHTML=jobs.map(([d,r,o])=>`<div class="job"><time>${d}</time><div><b>${r}</b><span>${o}</span></div></div>`).join('');
 const certs=[
- ['B.S. Computer Science, cum laude','University of Cebu, 2020–2024 · thesis on race bib identification with OpenCV and PyTorch · Leadership Awardee · 2nd place, Intercampus Research Forum'],
- ['Microsoft 365 Certified: Copilot and Agent Administration Fundamentals','Jun 2026'],
- ['Microsoft Applied Skills: Create Agents in Microsoft Copilot Studio','Feb 2026'],
- ['PhilNITS Level 1: IT Passport','Jun 2024'],
+ ['B.S. Computer Science, cum laude','University of Cebu, 2020 to 2024. Leadership Awardee, and 2nd place at the Intercampus Research Forum.'],
+ ['Microsoft 365 Certified: Copilot and Agent Administration Fundamentals','June 2026'],
+ ['Microsoft Applied Skills: Create Agents in Microsoft Copilot Studio','February 2026'],
+ ['PhilNITS Level 1, IT Passport','June 2024'],
  ['AWS Cloud Engineering, Accenture Technology Academy','May 2024']
 ];
 $('#certs').innerHTML=certs.map(([t,s])=>`<li>${t}<small>${s}</small></li>`).join('');

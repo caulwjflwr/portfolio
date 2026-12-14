@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jewel Cedrick Gesim portfolio</title>
+<meta name="claude:search" content="A one-page professional portfolio for a Power Platform architect and automation specialist, laid out as a modern bento grid. It shows case studies in Power Apps, Power Automate, Power BI, AI and data work, a training-results section with survey scores and Net Promoter Score bars, side projects, a toolkit, experience and certifications. Sky blue, deep ink and orange, set in Outfit and Inter; also prints as a PDF.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#08121f);--ink:light-dark(#0c1b2e,#e9f2fb);--sub:light-dark(#506078,#9fb2c8);
+ --card:light-dark(#f1f6fa,#0f1f33);--line:light-dark(#dde8f0,#1f3550);
+ --sky:#4fb3e8;--skyd:light-dark(#2f97d0,#6cc3f0);--deep:light-dark(#0c1b2e,#0f2238);--or:#ff7a1a;--r:22px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.05;margin:0;letter-spacing:-.015em}
+h1{font-size:clamp(40px,6.2vw,72px);font-weight:800}
+h2{font-size:clamp(30px,4vw,46px);font-weight:700}
+h3{font-size:20px;font-weight:600;line-height:1.2}
+p{margin:0 0 12px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+section{padding-block:clamp(40px,6vw,88px)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px;margin-bottom:28px}
+.head p{color:var(--sub);max-width:34em;margin:0;font-size:17px}
+
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;height:64px}
+nav b{font-family:Outfit;font-size:18px;font-weight:700;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav b i{width:30px;height:30px;border-radius:9px;background:var(--sky);display:grid;place-items:center;font-style:normal;color:#0c1b2e;font-size:14px}
+nav a{text-decoration:none;font-size:15px;font-weight:500;padding:8px 14px;border-radius:999px;color:var(--sub)}
+nav a:hover{background:var(--card);color:var(--ink)}
+nav a.hire{background:var(--ink);color:var(--bg)}
+
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tile{background:var(--card);border-radius:var(--r);padding:clamp(20px,2.4vw,30px)}
+.intro{grid-column:span 2;grid-row:span 2;background:var(--sky);color:#0c1b2e;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.intro .role{font-family:Outfit;font-size:clamp(19px,2vw,24px);font-weight:600;margin-top:14px}
+.intro .lede{font-size:clamp(16px,1.4vw,18px);max-width:32em;margin:0}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;background:rgba(255,255,255,.55);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:#14a05a}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:#0c1b2e;color:#fff;font-weight:600;text-decoration:none}
+.cta a.alt{background:transparent;color:#0c1b2e;border:2px solid #0c1b2e}
+.art{grid-column:span 2;grid-row:span 2;background:var(--deep);padding:14px;display:flex;align-items:center;justify-content:center;color:#fff}
+.art svg{width:100%;height:auto;display:block}
+.stat b{display:block;font-family:Outfit;font-weight:700;font-size:clamp(34px,3.8vw,50px);line-height:1}
+.stat b em{font-style:normal;color:var(--or)}
+.stat span{display:block;color:var(--sub);font-size:14px;margin-top:10px}
+
+.cases{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.case{grid-column:span 3;background:var(--card);border-radius:var(--r);padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;break-inside:avoid;transition:transform .2s}
+.case:hover{transform:translateY(-3px)}
+.case:nth-child(1),.case:nth-child(2){grid-column:span 3}
+.case:nth-child(n+3){grid-column:span 2}
+.case .k{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.case .k span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg);color:var(--skyd)}
+.case h3{font-size:clamp(20px,1.9vw,24px);margin-bottom:12px}
+.case p{color:var(--sub);font-size:15px}
+.case p b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 18px;padding:0;list-style:none}
+.tags li{font-size:13px;padding:3px 10px;border-radius:8px;border:1px solid var(--line)}
+.win{margin-top:auto;font-weight:500;padding:14px 16px;border-radius:14px;background:var(--bg);font-size:15px}
+.win strong{color:var(--or)}
+
+.train{background:var(--deep);color:#eaf3fb}
+.train .head p{color:#a9bdd2}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px}
+.tg .tile{background:rgba(255,255,255,.06)}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.big div b{display:block;font-family:Outfit;font-weight:700;font-size:clamp(44px,5.4vw,72px);line-height:1}
+.big div:first-child b{color:var(--sky)}
+.big span{display:block;color:#a9bdd2;font-size:14px;margin-top:8px}
+.nps{margin-top:26px}
+.nps .bar{display:flex;height:16px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.1)}
+.nps .bar i{display:block;height:100%}
+.nps small{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;color:#a9bdd2;font-size:13px;margin-top:8px}
+.rows{display:grid;gap:14px}
+.row .t{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:6px}
+.row .t b{font-family:Outfit;font-weight:600}
+.row .tr{height:10px;border-radius:999px;background:rgba(255,255,255,.1)}
+.row .tr i{display:block;height:100%;border-radius:999px;background:var(--sky)}
+.row.gap .tr i{background:var(--or)}
+.row.gap .t b{color:var(--or)}
+.scale{font-size:13px;color:#a9bdd2;margin-top:6px}
+.tg h3{margin-bottom:14px;font-size:18px}
+.likes{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.likes li{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);font-size:15px}
+.next{counter-reset:n;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.next li{font-size:15px;display:flex;gap:12px;align-items:baseline}
+.next li::before{content:"→";color:var(--or);font-weight:700}
+.src{font-size:13px;color:#a9bdd2;margin-top:16px}
+
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grid3 .tile{break-inside:avoid}
+.grid3 h3{font-size:18px;margin-bottom:8px}
+.grid3 p{color:var(--sub);font-size:15px;margin:0}
+.grid3 a{color:var(--skyd);font-weight:600}
+.side .tile{background:transparent;border:1px solid var(--line)}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.steps .tile{position:relative;break-inside:avoid}
+.steps em{font-style:normal;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--sky);color:#0c1b2e;font-family:Outfit;font-weight:700;margin-bottom:14px}
+.steps .tile:last-child em{background:var(--or)}
+.steps h3{font-size:19px;margin-bottom:6px}
+.steps p{color:var(--sub);font-size:15px;margin:0}
+
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.kit h3{font-size:17px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:14px;padding:4px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}
+.job{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 16px;padding:16px 0;border-top:1px solid var(--line);break-inside:avoid}
+.job:first-of-type{border-top:0}
+.job time{color:var(--sub);font-size:14px;padding-top:3px}
+.job b{font-family:Outfit;font-weight:600;font-size:18px}
+.job span{display:block;color:var(--sub);font-size:15px}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{padding:12px 0;border-top:1px solid var(--line);font-weight:500}
+ul.plain li:first-child{border-top:0}
+ul.plain small{display:block;color:var(--sub);font-size:14px;font-weight:400}
+.two h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:10px}
+
+footer{padding-block:0 clamp(32px,5vw,64px)}
+footer .tile{background:var(--sky);color:#0c1b2e;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding:clamp(28px,4vw,52px)}
+footer h2{margin-bottom:8px}
+footer p{margin:0}
+
+@media(max-width:980px){
+ .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .case:nth-child(n){grid-column:span 6}
+ .tg,.two{grid-template-columns:minmax(0,1fr)}
+ .grid3,.kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ nav a:not(.hire){display:none}
+}
+@media(max-width:560px){
+ .bento>*{grid-column:span 2}
+ .stat{grid-column:span 1 !important}
+ .grid3,.kit,.steps{grid-template-columns:minmax(0,1fr)}
+ .job{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.case{transition:none}.case:hover{transform:none}}
+@media print{
+ @page{size:A4;margin:10mm}
+ :root{color-scheme:light}
+ body{font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ nav{display:none}
+ section{padding-block:18px}
+ .wrap{padding-inline:2mm}
+ h1{font-size:44px}h2{font-size:28px}
+ .head{margin-bottom:14px}
+ .case:hover{transform:none}
+ .train,.tile,.case,.row{break-inside:avoid}
+ #train{break-before:page}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+  <div class="wrap">
+    <b><i>JG</i>Jewel Cedrick Gesim</b>
+    <a href="#work">Work</a>
+    <a href="#train">Training</a>
+    <a href="#side">After hours</a>
+    <a href="#kit">Toolkit</a>
+    <a href="#cv">Experience</a>
+    <a class="hire" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <section class="wrap" style="padding-top:clamp(20px,3vw,40px)">
+    <div class="bento">
+      <div class="tile intro">
+        <div>
+          <span class="badge">Based in Cebu, Philippines</span>
+          <h1>Jewel Cedrick Gesim</h1>
+          <div class="role">Power Platform architect · automation &amp; AI</div>
+        </div>
+        <p class="lede">I turn manual, spreadsheet-and-inbox processes into apps, flows and reports people actually use, then make them safe to ship and teach teams to run them.</p>
+        <div class="cta">
+          <a href="mailto:jewel.gesim@gmail.com">jewel.gesim@gmail.com</a>
+          <a class="alt" href="https://linkedin.com/in/jewel-gesim">LinkedIn</a>
+        </div>
+      </div>
+      <div class="tile art">
+        <svg viewBox="0 0 560 400" role="img" aria-label="Drawing of an automation pipeline: an email and a spreadsheet feed a flow, an AI step extracts data, and the result lands in an app and a report.">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dcecf7"/></linearGradient>
+            <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a4d"/><stop offset="1" stop-color="#ff6a00"/></linearGradient>
+            <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4fb3e8" stop-opacity=".35"/><stop offset="1" stop-color="#4fb3e8" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="280" cy="208" r="170" fill="url(#glow)"/>
+          <g fill="none" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9">
+            <path d="M132 112 C180 112 180 196 222 196"/>
+            <path d="M132 290 C180 290 180 214 222 214"/>
+            <path d="M338 205 L370 205"/>
+            <path d="M470 190 C500 190 500 110 470 104"/>
+            <path d="M470 220 C500 220 500 300 470 306"/>
+          </g>
+          <g fill="#000" opacity=".35">
+            <rect x="38" y="86" width="110" height="80" rx="12"/>
+            <rect x="38" y="262" width="110" height="80" rx="12"/>
+            <circle cx="288" cy="218" r="58"/>
+            <rect x="378" y="170" width="100" height="92" rx="14"/>
+            <rect x="398" y="62" width="150" height="104" rx="14"/>
+            <rect x="398" y="272" width="150" height="104" rx="14"/>
+          </g>
+          <rect x="30" y="76" width="110" height="80" rx="12" fill="url(#g1)"/>
+          <path d="M30 88 L85 126 L140 88" fill="none" stroke="#0c1b2e" stroke-width="2"/>
+          <text x="85" y="178" text-anchor="middle" font-family="Inter" font-size="14" fill="#cfe3f3">Email arrives</text>
+          <rect x="30" y="252" width="110" height="80" rx="12" fill="url(#g1)"/>
+          <g stroke="#4fb3e8" stroke-width="2"><path d="M30 278H140M30 304H140M66 252V332M104 252V332"/></g>
+          <path d="M42 252h86a12 12 0 0 1 12 12v14H30v-14a12 12 0 0 1 12-12z" fill="#22405f"/>
+          <text x="85" y="354" text-anchor="middle" font-family="Inter" font-size="14" fill="#cfe3f3">Spreadsheet</text>
+          <circle cx="280" cy="208" r="58" fill="#4fb3e8"/>
+          <path d="M244 186 A44 44 0 0 1 316 186" fill="none" stroke="#fff" stroke-width="4" opacity=".55"/>
+          <path d="M258 208h18l-6-8m6 8l-6 8M282 208h20" stroke="#0c1b2e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="280" y="292" text-anchor="middle" font-family="Inter" font-size="14" fill="#cfe3f3">Flow</text>
+          <rect x="370" y="160" width="100" height="92" rx="14" fill="url(#g2)"/>
+          <path d="M420 174 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6z" fill="#fff"/>
+          <text x="420" y="238" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#fff">AI</text>
+          <rect x="390" y="52" width="150" height="104" rx="14" fill="url(#g1)"/>
+          <path d="M404 52h122a14 14 0 0 1 14 14v8H390v-8a14 14 0 0 1 14-14z" fill="#22405f"/>
+          <rect x="404" y="86" width="56" height="10" rx="5" fill="#4fb3e8"/>
+          <rect x="404" y="104" width="122" height="8" rx="4" fill="#c4dcee"/>
+          <rect x="404" y="120" width="98" height="8" rx="4" fill="#c4dcee"/>
+          <rect x="470" y="134" width="56" height="14" rx="7" fill="#ff7a1a"/>
+          <text x="465" y="42" text-anchor="middle" font-family="Inter" font-size="14" fill="#cfe3f3">App</text>
+          <rect x="390" y="262" width="150" height="104" rx="14" fill="url(#g1)"/>
+          <g fill="#4fb3e8"><rect x="408" y="320" width="18" height="30" rx="3"/><rect x="434" y="302" width="18" height="48" rx="3"/><rect x="486" y="312" width="18" height="38" rx="3"/></g>
+          <rect x="460" y="284" width="18" height="66" rx="3" fill="#ff7a1a"/>
+          <text x="465" y="388" text-anchor="middle" font-family="Inter" font-size="14" fill="#cfe3f3">Report</text>
+        </svg>
+      </div>
+      <div class="tile stat"><b>+89</b><span>Net Promoter Score from the Python course I designed and taught</span></div>
+      <div class="tile stat"><b>1,041</b><span>help-desk entries turned into 77 AI-ready articles, rebuilt automatically</span></div>
+      <div class="tile stat"><b>~240</b><span>business solutions inventoried in one tracker app</span></div>
+      <div class="tile stat"><b>3.7M</b><span>rows of synthetic data behind a natural-language analytics demo</span></div>
+    </div>
+  </section>
+</header>
+
+<section class="wrap" id="work">
+  <div class="head"><h2>Selected work</h2><p>Enterprise builds from my roles at Xerox and Lexmark, described without internal names or data.</p></div>
+  <div class="cases" id="cases"></div>
+</section>
+
+<section class="train" id="train">
+  <div class="wrap">
+    <div class="head"><h2>Training results</h2><p>Python Crash Course for Power Platform developers: 7 weeks, 23 participants, post-training survey with 18 responses (78%).</p></div>
+    <div class="tg">
+      <div class="tile">
+        <div class="big">
+          <div><b>4.83</b><span>overall satisfaction out of 5; 15 of 18 gave a 5, the rest a 4</span></div>
+          <div><b>+89</b><span>Net Promoter Score; likelihood to recommend averaged 9.72 / 10</span></div>
+        </div>
+        <div class="nps">
+          <div class="bar" role="img" aria-label="16 promoters, 2 passives, 0 detractors"><i style="width:88.9%;background:var(--sky)"></i><i style="width:11.1%;background:#a9bdd2"></i></div>
+          <small><span>16 promoters</span><span>2 passives</span><span>0 detractors</span></small>
+        </div>
+        <p class="src" style="margin-top:18px">No one chose "Disagree" on any rating statement.</p>
+      </div>
+      <div class="tile">
+        <h3>Scores by area, out of 5</h3>
+        <div class="rows" id="scores"></div>
+        <p class="scale">Bars run from 1 to 5. Orange marks the gap I'm closing next.</p>
+      </div>
+      <div class="tile">
+        <h3>What participants liked most</h3>
+        <ul class="likes"><li>Hands-on exercises and examples</li><li>Relevance to real work: automating tasks, cleaning data</li><li>Interactive, engaging sessions</li><li>Clear explanations, even for beginners</li></ul>
+      </div>
+      <div class="tile">
+        <h3>What I'm changing for the next run</h3>
+        <ul class="next">
+          <li>A practice block on each participant's own work, to lift readiness to apply (3.89)</li>
+          <li>Materials shared a day ahead and software set up before session one</li>
+          <li>A short primer for people who have never coded, to even out the pace</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="more">
+  <div class="head"><h2>More enterprise builds</h2><p>Smaller apps, flows and tools shipped alongside the main projects.</p></div>
+  <div class="grid3" id="morelist"></div>
+</section>
+
+<section class="wrap side" id="side" style="padding-top:0">
+  <div class="head"><h2>Built after hours</h2><p>Web apps and games I design and code on my own time: full-stack JavaScript, Firebase, real users.</p></div>
+  <div class="grid3" id="sidelist"></div>
+</section>
+
+<section class="wrap" id="how" style="padding-top:0">
+  <div class="head"><h2>How I work</h2><p>The same four moves on every project, from a one-flow fix to a multi-team rollout.</p></div>
+  <div class="steps" id="steps"></div>
+</section>
+
+<section class="wrap" id="kit" style="padding-top:0">
+  <div class="head"><h2>Toolkit</h2><p>What I use day to day, beyond the core Power Platform.</p></div>
+  <div class="kit" id="kitlist"></div>
+</section>
+
+<section class="wrap" id="cv" style="padding-top:0">
+  <div class="two">
+    <div class="tile"><h2>Experience</h2><div id="jobs"></div></div>
+    <div class="tile"><h2>Education &amp; certifications</h2><ul class="plain" id="certs"></ul></div>
+  </div>
+</section>
+
+<footer class="wrap" id="contact">
+  <div class="tile">
+    <div>
+      <h2>Let's build something</h2>
+      <p>jewel.gesim@gmail.com · linkedin.com/in/jewel-gesim · Cebu, Philippines</p>
+    </div>
+    <div class="cta"><a href="mailto:jewel.gesim@gmail.com">Email me</a><a class="alt" href="https://linkedin.com/in/jewel-gesim">LinkedIn</a></div>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cases=[
+ {k:['Governance','DevOps','Training'],t:'Safe deployments across nine workstreams',
+  p:'Teams built apps and flows straight in shared environments, with no standard way to move them to production or prove they were documented.',
+  b:'Set up native solutions, environment variables and Power Platform Pipelines, plus a documentation hub app whose gate flow blocks a production deploy until the release document is approved. Then ran a 4-session workshop series (deck, hands-on lab, demo solution, cheat sheet) so architects can do it themselves.',
+  s:['Power Platform Pipelines','Dataverse','Canvas app','SharePoint','Power Automate'],
+  w:'A <strong>repeatable DEV → TEST → PROD path</strong>: trial deploy proven on a demo solution, production gate live in pilot.'},
+ {k:['AI enablement','Knowledge base'],t:'Help-desk data turned into an AI agent\'s knowledge',
+  p:'An internal AI help agent needed clean documents, but the source was a 1,000-row SharePoint list that changes every week.',
+  b:'Wrote a Python generator that groups 1,041 help options into 77 structured articles and PDFs, then rebuilt it as three flows: a nightly full rebuild, and change/delete triggers that regenerate only the affected documents.',
+  s:['Python','Power Automate','SharePoint','HTML → PDF','Copilot agents'],
+  w:'Knowledge source <strong>stays current on its own</strong>; a full rebuild of all documents runs in about 3 minutes.'},
+ {k:['Data & analytics','Proof of concept'],t:'"Ask your data" analytics demo',
+  p:'Leadership wanted to compare natural-language analytics on Databricks against our Power BI estate, without waiting on IT for data access.',
+  b:'Generated a realistic 3.7-million-row synthetic order-to-cash dataset with ten hidden business stories, then built a tuned Genie space and an AI/BI dashboard, all scripted through the Databricks CLI.',
+  s:['Databricks','Genie','SQL','Python'],
+  w:'A <strong>live, self-serve demo</strong> leaders can question in plain English.'},
+ {k:['Finance ops','Prediction'],t:'Early warning for credit blocks',
+  p:'The credit team found out about blocks only after the ERP applied them, too late to act.',
+  b:'Turned three ERP blocking rules into a day-by-day forward projection of each customer\'s payment lateness, in Python and then in the Power BI model with a customer drill-through.',
+  s:['Power BI','DAX','Python','SAP data'],
+  w:'Aims to flag at-risk accounts <strong>7–10 days ahead</strong>.'},
+ {k:['Document AI'],t:'Reading scanned authorization letters',
+  p:'Scanned PDFs with no text layer, often rotated, were being keyed into Excel by hand.',
+  b:'Built a folder-watching OCR pipeline that auto-detects rotation and extracts fields and tables from a YAML config. Now exploring Claude on Microsoft Foundry for the cloud version.',
+  s:['Python','OCR','YAML','Azure AI Foundry'],
+  w:'A new field is <strong>a config change, not a code change</strong>.'}
+];
+document.getElementById('cases').innerHTML=cases.map(c=>`<article class="case"><div class="k">${c.k.map(x=>`<span>${esc(x)}</span>`).join('')}</div><h3>${esc(c.t)}</h3><p><b>Problem.</b> ${esc(c.p)}</p><p><b>What I built.</b> ${esc(c.b)}</p><ul class="tags">${c.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="win">${c.w}</p></article>`).join('');
+
+const scores=[['Trainer',4.86],['Content',4.73],['Setup and logistics',4.64],['Confidence using Python',4.22],['Readiness to apply at work',3.89,1]];
+document.getElementById('scores').innerHTML=scores.map(([t,v,g])=>`<div class="row${g?' gap':''}"><div class="t"><span>${t}</span><b>${v.toFixed(2)}</b></div><div class="tr"><i style="width:${((v-1)/4*100).toFixed(1)}%"></i></div></div>`).join('');
+
+const more=[
+ ['Analyst survey platform','Canvas app and flows moved across tenants, with an admin "view as" mode and HTML email campaigns; ran live for about 70 process analysts.'],
+ ['Payment file bots','Email-triggered flows run Office Scripts to split and clean payment workbooks by country and reply from a shared mailbox, monthly, hands-free.'],
+ ['Solutions tracker with Ask AI','Canvas app over a SharePoint list of ~240 BAU reports, flows and apps, with a migration view and a chat panel wired to an LLM through a flow.'],
+ ['Disposition &amp; billing app','Mobile-friendly approval app with disposition and billing forms, approver routing and a test-as-user mode; cross-tenant migration plan with email-alias mapping.'],
+ ['Governance app redesign','Rebuilt a global governance tracker into a single screen with popup edit forms, required-field validation and derived region lookups.'],
+ ['Sprint capacity planner','Turned a scrum team\'s capacity spreadsheet into a web app, fixing several date and allocation errors in the original along the way.']
+];
+const side=[
+ ['Huddle Up party games','Multiplayer browser games joined by PIN: a hidden-object race, snakes and ladders, and Rambol sa Isla, a turn-based artillery game for up to 10 phones with live sync. <a href="https://huddle-up-games.web.app">huddle-up-games.web.app</a>'],
+ ['Event photo wall','Upload-and-gallery web app for about 130 party guests, designed to stay inside a free Firebase plan (compressed images, paged live gallery, per-device limits).'],
+ ['RSVP with code names','Party sign-up that creates a login with a generated code name, sends a receipt by email, and keeps guest data private with security rules.'],
+ ['Tiktik: Night Hunt','Prototype of a mobile survival shooter built on Philippine folklore, with level-up cards, upgrades, a boss finale and a demo-to-full-game unlock.'],
+ ['Civic-tech landing page','Early-access sign-up site for youth councils with A/B-tested headlines, PSGC location pickers, consent-checked storage and a private team dashboard.'],
+ ['Pricing engine','Tested pure-function quoting engine (18 unit tests) built to replace a spreadsheet calculator for a subscription product.']
+];
+const tile=a=>a.map(([t,d])=>`<div class="tile"><h3>${t}</h3><p>${d}</p></div>`).join('');
+document.getElementById('morelist').innerHTML=tile(more);
+document.getElementById('sidelist').innerHTML=tile(side);
+
+const steps=[
+ ['Find the manual work','Sit with the people doing it, map the steps and the data, and agree what done looks like.'],
+ ['Prototype fast','A working app or flow on sample data within days, so feedback is about something real.'],
+ ['Ship it properly','Solutions, environment variables and pipelines, so DEV, TEST and PROD stay in step.'],
+ ['Document and teach','Technical docs, run sheets and hands-on training so the team can own it.']
+];
+document.getElementById('steps').innerHTML=steps.map(([t,d],i)=>`<div class="tile"><em>${i+1}</em><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const kit=[
+ ['Power Platform',['Power Apps','Power Fx','Power Automate','Power BI','DAX','Copilot Studio','Dataverse','Pipelines']],
+ ['Microsoft 365',['SharePoint','Teams','Outlook','Office Scripts','Graph API','Entra ID']],
+ ['AI',['Copilot Studio agents','Azure AI Foundry','Claude & GPT APIs','Prompt design','Document extraction']],
+ ['Data',['Python','pandas','OCR','SQL','Databricks','Genie']],
+ ['Web',['JavaScript','HTML/CSS','Firebase','Node.js','Git']],
+ ['Ways of working',['Solution architecture','ALM','Agile / SAFe','Scrum master','Project management','Workshops']]
+];
+document.getElementById('kitlist').innerHTML=kit.map(([t,a])=>`<div class="tile"><h3>${t}</h3><div class="chips">${a.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const jobs=[
+ ['Mar 2026 – now','DX Solutions Architect','Xerox · AI use cases with Copilot Studio and Azure AI, Power Platform architecture, ALM rollout'],
+ ['Part-time','Power Platform Developer','Freelance · end-to-end automation and apps for client operations'],
+ ['Aug 2024 – Mar 2026','DX Automations Project Manager','Lexmark · automation workflows and dashboards with Power Platform and Python'],
+ ['Aug 2024 – 2026','College Instructor (part-time)','University of Cebu · Java OOP, C programming, Lean Startup']
+];
+document.getElementById('jobs').innerHTML=jobs.map(([d,r,o])=>`<div class="job"><time>${d}</time><div><b>${r}</b><span>${o}</span></div></div>`).join('');
+
+const certs=[
+ ['B.S. Computer Science, Cum Laude','University of Cebu, 2020–2024 · thesis on race bib identification with OpenCV and PyTorch · Leadership Awardee · 2nd place, Intercampus Research Forum'],
+ ['Microsoft 365 Certified: Copilot and Agent Administration Fundamentals','Jun 2026'],
+ ['Microsoft Applied Skills: Create Agents in Microsoft Copilot Studio','Feb 2026'],
+ ['PhilNITS Level 1: IT Passport','Jun 2024'],
+ ['AWS Cloud Engineering, Accenture Technology Academy','May 2024']
+];
+document.getElementById('certs').innerHTML=certs.map(([t,s])=>`<li>${t}<small>${s}</small></li>`).join('');
+}
+</script>
+</body>
+</html>

@@ -172,14 +172,147 @@ footer{padding:28px 0;font-size:14px;color:var(--sub);border-top:1px solid var(-
  section{padding-block:22px}
  .hero{padding-block:4px 16px}
  .case{padding-block:20px}
- .shot{height:210px}
+ .shot{height:132px}.big div,.ai dl div{break-inside:avoid}
 }
+
+/* flow */
+/* three views: start (landing), plain, tour. Without JavaScript everything shows. */
+html[data-v=start] :is(nav.top,#full,.contact,footer,.canvas,.guide,.hero .row),
+html[data-v=plain] :is(.canvas,.guide,.modes),
+html[data-v=tour] :is(nav.top,#start,#full,.contact,footer),
+html:not([data-v]) :is(.canvas,.guide,.modes){display:none}
+html[data-v=tour]{scroll-padding-top:24px}
+html[data-v=tour] .pn{top:24px}
+html[data-v=tour] .canvas{border:0;min-height:calc(100vh - 100px);padding-top:clamp(32px,11vh,110px)}
+html[data-v=tour] .canvas:has(#run[hidden]){display:grid;align-items:center;padding-block:32px}
+.hero.f .lede{text-wrap:balance}
+nav.top a{white-space:nowrap}
+[tabindex="-1"]:focus{outline:none}
+html[data-v=start] .hero.f{min-height:100vh;min-height:100svh;display:grid;align-items:center;text-align:center;padding-block:32px;background:radial-gradient(ellipse 60% 55% at 50% 46%,var(--bg) 35%,transparent),radial-gradient(circle,#2a2e34 1px,transparent 1.3px) 50% 0/22px 22px,#0e0f11}
+html[data-v=start] h1{font-size:clamp(42px,6.6vw,80px)}
+html[data-v=start] .lede{margin-inline:auto;max-width:720px}
+html[data-v=start] .l2{display:block}
+html[data-v=start] .modes{margin:44px auto 0}
+html[data-v=start] #typed{color:var(--acc);font-weight:500}
+#typed.on::after{content:"";display:inline-block;width:2px;height:1.05em;margin-left:3px;vertical-align:-.17em;background:var(--acc);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+h1 .w{display:inline-block;white-space:nowrap}
+h1 .w span{display:inline-block}
+html[data-v=start] h1 .w span{animation:rise .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--n)*28ms)}
+html[data-v=start] :is(.role,.lede,.modes){animation:fade .6s ease-out both}
+html[data-v=start] .lede{animation-delay:.55s}
+html[data-v=start] .modes{animation-delay:.8s}
+@keyframes rise{from{opacity:0;transform:translateY(.45em);filter:blur(8px)}}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+nav.top .home{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:inherit}
+.hero.f{padding-block:clamp(40px,5vw,64px) clamp(28px,3vw,40px)}
+.hero.f .role{margin-bottom:12px}
+.hero.f .lede{margin-top:16px}
+.canvas{position:relative;border-block:1px solid var(--line);background:radial-gradient(circle,#2a2e34 1px,transparent 1.3px) 0 0/22px 22px,#0e0f11;padding-block:44px 56px}
+.canvas .wrap{position:relative}
+.wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.wires path{fill:none;stroke:#454b54;stroke-width:2}
+.wires path.lit{stroke:var(--ok);stroke-dasharray:1;stroke-dashoffset:1;animation:draw .5s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.node{position:relative;background:var(--s1);border:1px solid #3a3f47;border-radius:12px;color:var(--ink);font:inherit;text-align:left}
+.ic{flex:none;width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:#26303f;color:var(--acc)}
+.ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.trig{width:min(100%,430px);margin:0 auto;padding:18px 20px;display:flex;gap:14px;align-items:center}
+.trig small{display:block;color:var(--sub);font-size:14px}
+.trig h2{font-size:21px}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px}
+button.node{cursor:pointer;display:flex;gap:14px;align-items:flex-start;padding:16px 18px;width:100%;transition:border-color .15s,background .15s,opacity .25s}
+button.node:hover{border-color:var(--acc);background:var(--s2)}
+button.node b{display:block;font-weight:600;line-height:1.35}
+button.node small{display:block;color:var(--sub);font-size:14px;line-height:1.45;margin-top:3px}
+.picks .node.off>*{opacity:.6}
+.picks .node.off:hover>*,.picks .node.off:focus-visible>*{opacity:1}
+.picks .node.sel{border-color:var(--ok)}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:780px;margin-top:30px}
+.modes p{grid-column:1/-1;font-weight:600}
+.modes .node[aria-pressed=true]{border-color:var(--acc);background:var(--s2)}
+.guide [hidden]{display:none}
+.guide{position:fixed;inset:auto 0 0;z-index:9;background:#1f2227;border-top:1px solid #3a3f47}
+.guide .wrap{display:flex;align-items:center;gap:22px;padding-block:14px}
+.gt{flex:1}
+.gt b{display:block;font-weight:600}
+.gt span{display:block;color:var(--sub);font-size:15px;line-height:1.45}
+.gb{display:flex;gap:10px}
+.guide button{font-family:inherit;cursor:pointer;white-space:nowrap}
+.lk{background:none;border:0;color:var(--acc);font-size:15px;font-weight:500;min-height:44px;padding:0 4px}
+.lk:hover{text-decoration:underline}
+.bar{position:absolute;left:0;right:0;top:-2px;height:3px}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+html[data-v=tour] body{padding-bottom:100px}
+.run{display:grid;grid-template-columns:calc((100% - 40px)/3) minmax(0,1fr);gap:20px;align-items:start;margin-top:60px}
+.run[hidden]{display:none}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.steps>li{position:relative}
+.steps>li+li::before{content:"";position:absolute;left:50%;top:-22px;height:22px;width:2px;margin-left:-1px;background:#454b54;transition:background .3s}
+.steps li.run-now::before,.steps li.done::before{background:var(--ok)}
+.steps .node{align-items:center}
+.steps .node>span:nth-child(2){flex:1}
+.steps li.wait .node>*{opacity:.7}
+.steps li.run-now .node{border-color:var(--acc)}
+.steps .node[aria-expanded=true]{border-color:var(--acc);background:var(--s2)}
+.tick{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid #454b54}
+.run-now .tick{border-color:var(--acc);border-right-color:transparent;animation:spin .7s linear infinite}
+.done .tick,.sel .tick{border-color:var(--ok);background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23121316' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 8.4l2.7 2.6L12 5.4'/%3E%3C/svg%3E") center/16px no-repeat}
+.steps li.yours .tick{background:none;border-color:var(--acc)}
+.picks .tick{display:none;margin-left:auto}.picks .sel .tick{display:block}
+@keyframes spin{to{transform:rotate(1turn)}}
+.pn{position:sticky;top:84px;background:var(--s1);border:1px solid #3a3f47;border-radius:14px;padding:clamp(20px,2.6vw,32px);min-height:260px}
+.pn[hidden]{display:none}
+.pn h3{font-size:24px;margin-bottom:14px}
+.pn p{color:var(--sub);margin-top:12px}
+.pn p.where{color:var(--acc);margin-top:0}
+.pn p.out{color:var(--ink)}
+.pn p.tools{font-size:14px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.pn .shot{margin-bottom:24px;height:270px}
+.pn .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.pn .idle{color:var(--sub);margin:0}
+.pl{margin:0;padding:0;list-style:none}
+.pl li{padding:14px 0;border-top:1px solid var(--line)}
+.pl li:first-child{border-top:0;padding-top:0}
+.pl b{font-weight:600;display:block}
+.pl span{display:block;color:var(--sub);font-size:15.5px}
+.gate{background:#0e0f11;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:26px}
+.stg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.stg div{position:relative;border:1px solid #3a3f47;border-radius:10px;padding:12px;background:var(--s1);font-size:14px;color:var(--sub)}
+.stg div+div::before{content:"";position:absolute;right:100%;top:50%;width:26px;height:2px;margin-right:1px;background:#454b54}
+.stg b{display:block;color:var(--ink);font-size:16px}
+.stg .g{border-color:var(--ok)}.stg .g span{color:var(--ok)}.stg .g::before{background:var(--ok)!important}
+.stg .h{border-color:var(--warn)}.stg .h span{color:var(--warn)}
+.stg .r{border-color:var(--acc)}.stg .r span{color:var(--acc)}
+.rdoc{display:flex;justify-content:space-between;gap:12px;margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--s1);border:1px solid var(--line);font-size:15px}
+.rdoc span{color:var(--sub)}.rdoc.g span{color:var(--ok)}.rdoc.h span{color:var(--warn)}
+.gate .say{color:var(--ink);font-size:15.5px;min-height:3.2em}
+.gate .row{margin-top:14px}
+.gate .btn{font-family:inherit;cursor:pointer;min-height:44px}
+.gate .btn:disabled{opacity:.5;cursor:default}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:860px){
+ nav.top a.keep:not(.btn){display:flex}
+ nav.top .wrap{gap:16px}
+ html[data-v=tour] .canvas{min-height:calc(100svh - 190px)}
+ .picks{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:34px}
+ .run{grid-template-columns:minmax(0,1fr);margin-top:36px}
+ .steps li .pn{position:static;margin-top:10px}
+}
+@media(max-width:700px){.modes{grid-template-columns:minmax(0,1fr);gap:12px}.guide .wrap{flex-wrap:wrap;gap:8px 12px;padding-block:12px}.gt{flex:1 0 100%}.gb{margin-left:auto}html[data-v=tour] body{padding-bottom:190px}}
+@media(max-width:520px){.stg{gap:14px}.stg div{padding:10px 8px;font-size:13px}.stg div+div::before{width:14px}.rdoc{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html[data-v=start] :is(h1 .w span,.role,.lede,.modes){animation:none}.wires path.lit{animation:none;stroke-dashoffset:0}.run-now .tick{animation:none}}
+@media print{html .canvas,html .guide,html .modes{display:none!important}html[data-v] :is(#start,#full,.contact,footer){display:block!important}html[data-v] body{padding-bottom:0!important}html[data-v] .hero.f{min-height:0!important;text-align:left!important;background:none!important}html[data-v] .lede{margin-inline:0!important}}
+html[data-v=tour] body{background:#0e0f11}
+nav.top .home i{flex:none}
 </style>
+<script>{const h=location.hash.slice(1);document.documentElement.dataset.v=!h?"start":h==="tour"?"tour":"plain"}</script>
 </head>
 <body>
 <nav class="top" aria-label="Sections">
   <div class="wrap">
-    <b><i>JG</i>Jewel Gesim</b>
+    <b><a class="home keep" href="#start"><i>JG</i>Jewel Gesim</a></b>
+    <a class="keep" href="#tour">Guided tour</a>
     <a href="#work">Work</a>
     <a href="#ai">AI agents</a>
     <a href="#teaching">Teaching</a>
@@ -188,19 +321,39 @@ footer{padding:28px 0;font-size:14px;color:var(--sub);border-top:1px solid var(-
   </div>
 </nav>
 
-<header class="hero">
+<header class="hero f" id="start">
   <div class="wrap">
     <p class="role">AI Automation Architect, Power Platform. Based in Cebu, Philippines.</p>
-    <h1>Jewel Cedrick Gesim</h1>
-    <p class="lede">I design automation and AI solutions on Microsoft Power Platform. Most of my projects start as an inbox or a shared spreadsheet and end as an app or flow that a team runs on its own. At <b>Xerox</b> I also set up the deployment pipelines and training that let other teams build the same way.</p>
-    <div class="row">
-      <a class="btn" href="mailto:jewel.gesim@gmail.com?subject=Hello%20Jewel">Email me</a>
-      <a class="btn o" href="https://linkedin.com/in/jewel-gesim">LinkedIn</a>
+    <h1 id="name" tabindex="-1">Jewel Cedrick Gesim</h1>
+    <p class="lede">I turn <span id="typed">manual work</span> <span class="l2">into apps and flows that a team can run on its own.</span></p>
+    <div class="row"><a class="btn" href="mailto:jewel.gesim@gmail.com?subject=Hello%20Jewel">Email me</a><a class="btn o" href="https://linkedin.com/in/jewel-gesim">LinkedIn</a></div>
+    <div class="modes" role="group" aria-label="How would you like to see my work?">
+      <p>How would you like to see my work?</p>
+      <button class="node" type="button" data-m="plain" aria-pressed="false"><span class="ic" data-i="page"></span><span><b>Plain page</b><small>Everything on one page. Best if you're short on time.</small></span></button>
+      <button class="node" type="button" data-m="tour" aria-pressed="false"><span class="ic" data-i="bolt"></span><span><b>Guided tour</b><small>Answer one question and I'll walk you through the parts that fit, step by step.</small></span></button>
     </div>
   </div>
 </header>
 
-<main>
+<div class="canvas" id="flow">
+  <div class="wrap" id="board">
+    <svg class="wires" id="wires" aria-hidden="true"></svg>
+    <div class="node trig" id="trig"><span class="ic" data-i="bolt"></span><div><small>Start here</small><h2 tabindex="-1">What brings you here?</h2></div></div>
+    <div class="picks" id="picks"></div>
+    <div class="run" id="run" hidden><ol class="steps" id="steps"></ol><div class="pn" id="pn"></div></div>
+    <div class="sr" role="status" id="say"></div>
+  </div>
+</div>
+<div class="guide" id="guide" role="region" aria-label="Tour guide">
+  <div class="wrap">
+    <div class="gt"><b id="gh"></b><span id="gp"></span></div>
+    <button class="lk" type="button" id="gx">Plain page</button>
+    <div class="gb"><button class="btn o" type="button" id="bk">Back</button><button class="btn" type="button" id="nx">Next</button></div>
+  </div>
+  <div class="bar"><i id="gi"></i></div>
+</div>
+
+<main id="full">
 <section id="work">
   <div class="wrap">
     <div class="intro"><h2>Selected work</h2><p>Five projects from my work at Xerox and Lexmark and for a freelance client. The previews use sample data.</p></div>
@@ -370,6 +523,167 @@ const certs=[
  ['AWS Cloud Engineering, Accenture Technology Academy','May 2024']
 ];
 $('#certs').innerHTML=certs.map(([t,s])=>`<li>${t}<small>${s}</small></li>`).join('');
+
+/* ---------- flow ---------- */
+const I={page:'<path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/>',bolt:'<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>',person:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>',wrench:'<path d="M14 7a4 4 0 0 1 5-4l-2 3 1 1 3-2a4 4 0 0 1-5 5L8 20a2.5 2.5 0 0 1-4-4z"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',bag:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/>',gate:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',book:'<path d="M4 5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2zM4 20a2 2 0 0 0 2 1h14v-3"/>',truck:'<path d="M2 6h12v11H2zM14 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>',inbox:'<path d="M3 13l3-8h12l3 8v6H3zM3 13h5l1 3h6l1-3h5"/>',scan:'<path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M8 10h8M8 14h5"/>',cap:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5"/>',award:'<circle cx="12" cy="9" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/>',code:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>',star:'<path d="M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3.2 1.2-6.3L3 9.6l6.3-.8z"/>'};
+const ic=n=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
+document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=ic(e.dataset.i));
+
+const list=(h,rows)=>`<h3>${h}</h3><ul class="pl">${rows.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('')}</ul>`;
+const project=k=>{const c=cases.find(x=>x.ui===k);return `${k==='gates'?'<div class="gate" id="gate"></div>':`<div class="shot" aria-hidden="true">${ui[k]}</div>`}<p class="where">${esc(c.w)}</p><h3>${esc(c.t)}</h3>${c.p.map(x=>`<p>${esc(x)}</p>`).join('')}<p class="out">${esc(c.o)}</p><p class="tools">${esc(c.k)}</p>`};
+const sideOf=n=>{const s=side.find(x=>x[0]===n);return [esc(s[0]),`${esc(s[2])} ${s[3]?`<a href="${s[3]}">${s[4]}</a>`:`(${esc(s[1])})`}`]};
+const mail=(h,p,sub)=>`<h3>${h}</h3><p>${p}</p><div class="row"><a class="btn" href="mailto:jewel.gesim@gmail.com?subject=${encodeURIComponent(sub)}">Email me</a><a class="btn o" href="https://linkedin.com/in/jewel-gesim">LinkedIn</a></div><p>jewel.gesim@gmail.com</p>`;
+const teach=()=>list('Teaching',[['Python for Power Platform developers','At Xerox in 2026 I designed and taught a seven-week course for 23 developers. Eighteen answered the follow-up survey and rated it 4.83 out of 5 on average.'],['College instructor, part-time','I taught Java, C and Lean Startup to first-year students at the University of Cebu from 2024 to 2026.']]);
+
+const S={
+ jobs:['bag','My experience','Four roles since 2024',()=>list('Experience',jobs.map(([d,r,o])=>[r,`${o}, ${d.toLowerCase()}`]))],
+ gates:['gate','Try a release gate','Release process at Xerox',()=>project('gates')],
+ kb:['book','Keep an AI agent\'s answers current','Help desk content at Xerox',()=>project('kb')],
+ field:['truck','Get a field team off paper','Construction contractor',()=>project('field')],
+ disp:['inbox','Move requests out of email','Device requests at Lexmark',()=>project('disp')],
+ ocr:['scan','Stop retyping scanned letters','Letter reader at Lexmark and Xerox',()=>project('ocr')],
+ teach:['cap','My teaching','University and company courses',teach],
+ certs:['award','Education and certifications','Degree, Microsoft, AWS, PhilNITS',()=>list('Education and certifications',certs)],
+ start:['wrench','How I would start','If we worked on your process',()=>list('How I would start',[['Sit with the people doing the work','I watch the manual process first, including the parts nobody wrote down.'],['Get something working on real data','I aim for a small working version within a few days, so we can react to it.'],['Write it down','I document it well enough that your team can own it after I leave.']])],
+ play:['star','Things you can open now','Three of my side projects',()=>list('Things you can open now',['Salo Moments','Huddle Up','The Card Box'].map(sideOf))],
+ wip:['code','What I\'m still building','Two games and a learning app',()=>list('Still being built',['Folklore Hunters','Brain Beasts','Little Steps'].map(sideOf))],
+ agents:['bolt','How I build with AI agents','Claude Code connected over MCP',()=>`<h3>Building with AI agents</h3><p>Most of my build work now runs through an AI coding agent, Claude Code, connected to Microsoft and data tools over the Model Context Protocol.</p><p>The agent handles the repetitive parts. I decide the design, review every change before it is published, and release through the same pipelines as any other work.</p>`],
+ hire:['mail','Send an email','The last step is yours',()=>mail('Talk to me about a role','Tell me about the team and what you need built. I\'m open to Power Platform architecture and AI automation work.','A role on our team')],
+ fix:['mail','Send an email','The last step is yours',()=>mail('Tell me about your process','A few lines is enough: what comes in, who touches it, and where it gets stuck.','A process we want to fix')],
+ hello:['mail','Send an email','The last step is yours',()=>mail('Say hello','Questions about anything here are welcome.','Hello Jewel')]
+};
+const paths={
+ hiring:['person','I\'m hiring','Experience, main projects and certifications',['jobs','gates','kb','teach','certs','hire']],
+ process:['wrench','I have a process to fix','Work that may look like yours',['disp','ocr','field','start','fix']],
+ looking:['eye','Just looking around','Side projects, AI agents and a gate to open',['play','wip','agents','gates','hello']]
+};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches, small=matchMedia('(max-width:860px)');
+const wait=ms=>new Promise(r=>setTimeout(r,calm?0:ms));
+const picks=$('#picks'),run=$('#run'),steps=$('#steps'),pn=$('#pn'),wires=$('#wires'),board=$('#board');
+let cur=null,open=null,token=0;
+const hints={gates:'Press the buttons in the demo to try a release, then press Next.',play:'The links open the real sites. Press Next when you\'re ready.'};
+
+picks.innerHTML=Object.entries(paths).map(([k,[i,t,s]])=>`<button class="node" type="button" data-k="${k}" aria-pressed="false"><span class="ic">${ic(i)}</span><span><b>${t}</b><small>${s}</small></span><span class="tick"></span></button>`).join('');
+
+function wire(){
+ const o=board.getBoundingClientRect(),r=e=>{const b=e.getBoundingClientRect();return{x:b.left-o.left+b.width/2,t:b.top-o.top,b:b.bottom-o.top}};
+ const p=(a,b,lit)=>{const m=b.t-24;return `<path pathLength="1" class="${lit?'lit':''}" d="M${a.x} ${a.b}V${m}H${b.x}V${b.t}"/>`};
+ const t=r($('#trig')),bs=[...picks.children];
+ let h=bs.map(b=>p(t,r(b))).join('');
+ const sel=bs.find(b=>b.dataset.k===cur);
+ if(sel){h+=p(t,r(sel),1);if(steps.firstChild)h+=p(r(sel),r(steps.firstChild.firstChild),1)}
+ wires.innerHTML=h;
+}
+/* redraw on size changes without replaying the animation */
+new ResizeObserver(()=>{wire();wires.querySelectorAll('.lit').forEach(e=>{e.style.animation='none';e.style.strokeDashoffset=0})}).observe(picks);
+
+function place(){const li=open!==null&&steps.children[open];if(small.matches&&li)li.append(pn);else run.append(pn)}
+small.addEventListener('change',place);
+
+function guide(){
+ const n=cur?paths[cur][3].length:0,i=open,last=cur&&i===n-1;
+ $('#gh').textContent=!cur?'First, pick the reason closest to yours':i===null?'Starting your tour':`Step ${i+1} of ${n}: ${S[paths[cur][3][i]][1]}`;
+ $('#gp').textContent=!cur?'You can change it at any time.':i===null?'':last?'That\'s the end of the tour. Email me, or try another path.':hints[paths[cur][3][i]]||'Have a read, then press Next. You can also click any step to jump to it.';
+ $('#bk').hidden=false;$('#nx').hidden=!cur||i===null;$('#nx').textContent=last?'Try another path':'Next';
+ $('#gi').style.width=n&&i!==null?(i+1)/n*100+'%':0;
+}
+const go=e=>e.scrollIntoView({block:'start',behavior:calm?'auto':'smooth'});
+
+/* a step runs when the visitor reaches it, so the green ticks show what they have seen */
+async function show(i,scroll){
+ const me=++token,key=paths[cur][3][i],li=steps.children[i];
+ open=i;
+ [...steps.children].forEach((l,n)=>{l.firstChild.setAttribute('aria-expanded',String(n===i));if(l.classList.contains('run-now'))l.className='wait'});
+ guide();
+ if(li.className==='wait'){li.className='run-now';await wait(350);if(me!==token)return;li.className=li.nextSibling?'done':'done yours'}
+ pn.hidden=false;pn.innerHTML=S[key][3]();
+ if($('#gate'))gate();
+ place();
+ $('#say').textContent=$('#gh').textContent;
+ if(scroll)go(small.matches?li:run);
+}
+
+async function start(k){
+ cur=k;open=null;token++;
+ [...picks.children].forEach(b=>{const s=b.dataset.k===k;b.classList.toggle('sel',s);b.classList.toggle('off',!s);b.setAttribute('aria-pressed',String(s))});
+ run.append(pn);pn.hidden=small.matches;pn.innerHTML='';
+ steps.innerHTML=paths[k][3].map(s=>`<li class="wait"><button class="node" type="button" aria-expanded="false"><span class="ic">${ic(S[s][0])}</span><span><b>${S[s][1]}</b><small>${S[s][2]}</small></span><span class="tick"></span></button></li>`).join('');
+ [...steps.children].forEach((l,i)=>l.firstChild.onclick=()=>show(i,small.matches));
+ run.hidden=false;wire();guide();
+ go(picks.querySelector('.sel'));
+ const me=token;await wait(600);if(me===token)show(0);
+}
+picks.addEventListener('click',e=>{const b=e.target.closest('button');if(b)start(b.dataset.k)});
+$('#nx').onclick=()=>open===paths[cur][3].length-1?go($('#trig')):show(open+1,1);
+$('#bk').onclick=()=>{if(!cur)view('start');else if(open)show(open-1,1);else reset()};
+function reset(){
+ cur=open=null;token++;run.hidden=true;
+ [...picks.children].forEach(b=>{b.classList.remove('sel','off');b.setAttribute('aria-pressed','false')});
+ wire();guide();go($('#trig'));
+}
+
+/* ---------- views ---------- */
+const root=document.documentElement,full=$('#full');
+function apply(v,id,focus){
+ root.dataset.v=v;
+ if(v==='tour'){wire();guide()}
+ const to=v==='tour'&&open!==null?(small.matches?steps.children[open]:run):id&&document.getElementById(id);
+ if(to)to.scrollIntoView({block:'start',behavior:'instant'});else scrollTo({top:0,behavior:'instant'});
+ if(focus&&!id){const h=v==='tour'?$('#trig h2'):v==='plain'?$('#name'):$('[data-m]');h.focus({preventScroll:true})}
+ type(v==='start');
+}
+function view(v,id){history.pushState(null,'',v==='start'?location.pathname+location.search:'#'+(id||v));apply(v,id,true)}
+function route(focus){
+ const h=location.hash.slice(1);
+ if(!h)apply('start',null,focus);else if(h==='tour'||h==='plain')apply(h,null,focus);else apply('plain',h);
+}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>view(b.dataset.m));
+$('#gx').onclick=()=>view('plain');
+document.querySelectorAll('nav.top a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const h=a.hash.slice(1);if(h==='start'||h==='tour')view(h);else view('plain',h)}));
+addEventListener('popstate',()=>route(true));
+
+/* ---------- landing text effects ---------- */
+{const h=$('#name');let n=0;h.setAttribute('aria-label',h.textContent);
+ h.innerHTML=h.textContent.split(' ').map(w=>`<span class="w" aria-hidden="true">${[...w].map(c=>`<span style="--n:${n++}">${c}</span>`).join('')}</span>`).join(' ')}
+const words=['shared inboxes','messy spreadsheets','paper forms','scanned letters','manual work'];
+let typing=0;
+/* types through the list once and stops on the last phrase */
+async function type(on){
+ const me=++typing,el=$('#typed'),last=words[words.length-1];
+ el.classList.remove('on');el.textContent=last;
+ if(!on||calm)return;
+ const ok=async ms=>{await wait(ms);return me===typing};
+ el.textContent=words[0];el.classList.add('on');
+ for(let i=0;i<words.length;i++){
+  if(i)for(let n=1;n<=words[i].length;n++){el.textContent=words[i].slice(0,n);if(!await ok(52))return}
+  if(i===words.length-1)break;
+  if(!await ok(i?1300:2300))return;
+  for(let n=words[i].length-1;n>=0;n--){el.textContent=words[i].slice(0,n)||'\u200b';if(!await ok(26))return}
+ }
+ if(await ok(1800))el.classList.remove('on');
+}
+route(false);
+
+/* ---------- release gate demo ---------- */
+function gate(){
+ const el=$('#gate');let st='new';
+ const V={
+  new:['Not deployed','','Draft','','Version 1.4 passed testing and the team wants it live. Press the button to deploy it.',[['Deploy to PROD','blocked']]],
+  blocked:['Blocked','h','Draft','h','The gate stopped it. The release document is still a draft, so production hasn\'t changed.',[['Submit the document for review','review']]],
+  review:['On hold','h','In review','h','Now you\'re the architect. The document covers the owner, the connections and how to roll back.',[['Approve','ok'],['Send it back','back']]],
+  back:['Blocked','h','Changes requested','h','It went back to the team with your comments. PROD stays locked until they resubmit.',[['Resubmit the document','review']]],
+  ok:['Ready','','Approved','g','The document is approved and the gate is open. Try the deployment again.',[['Deploy to PROD','go']]],
+  go:['Deploying','r','Approved','g','Deploying version 1.4 to production.',[]],
+  done:['Live','g','Approved','g','It\'s live, and the approved document is on record with it. Every release for the pilot teams goes through this check.',[['Start over','new']]]
+ };
+ const draw=(focus)=>{
+  const [p,pc,d,dc,say,bt]=V[st];
+  el.innerHTML=`<div class="stg"><div class="g"><b>DEV</b><span>Done</span></div><div class="g"><b>TEST</b><span>Done</span></div><div class="${pc}"><b>PROD</b><span>${p}</span></div></div><div class="rdoc ${dc}"><b>Release document</b><span>${d}</span></div><p class="say" tabindex="-1">${say}</p><div class="row">${bt.map(([t,n],i)=>`<button class="btn${i?' o':''}" type="button" data-n="${n}">${t}</button>`).join('')||'<button class="btn" type="button" disabled>Deploying</button>'}</div>`;
+  if(focus){(el.querySelector('button:not(:disabled)')||el.querySelector('.say')).focus({preventScroll:true});$('#say').textContent=say}
+ };
+ el.onclick=async e=>{const b=e.target.closest('[data-n]');if(!b)return;st=b.dataset.n;draw(1);if(st==='go'){await wait(1300);if(el.isConnected){st='done';draw(1)}}};
+ draw();
+}
 }
 </script>
 </body>

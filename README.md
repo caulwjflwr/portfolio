@@ -1,6 +1,8 @@
-# Jewel Cedrick Gesim — Portfolio
+# Jewel Cedrick Gesim, Portfolio
 
-One-page portfolio: Power Platform architecture, automation and AI work, training results, and side projects.
+Live at https://caulwjflwr.github.io/portfolio/
 
-- `index.html` — the site (open in a browser; works as-is on GitHub Pages)
-- `Gesim_Portfolio.pdf` — printable version
+Visitors choose a plain page or a guided tour that runs like an automation flow.
+
+- `index.html`: the whole site, no build step. Link straight to a view with `#plain` or `#tour`.
+- `Gesim_Portfolio.pdf`: printable version, made by printing the page to PDF.
